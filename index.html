@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Library</title>
+  <meta name="description" content="Alessio's library of books: read, reading and to read.">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('book-library.theme') || ''; } catch { /* storage off */ }</script>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="top">
+    <h1>Book Library</h1>
+    <p class="count" id="count"></p>
+    <span class="save-info" id="save-info" role="status"></span>
+    <button class="theme-btn" id="theme" type="button">Theme</button>
+    <button class="edit" id="edit" type="button">Edit</button>
+  </header>
+
+  <form class="filters" id="filters" onsubmit="return false">
+    <input type="search" name="q" placeholder="Search title or author…" aria-label="Search">
+    <fieldset class="statuses" aria-label="Status">
+      <label><input type="checkbox" name="status" value="to read" checked>To read</label>
+      <label><input type="checkbox" name="status" value="maybe read" checked>Maybe</label>
+      <label><input type="checkbox" name="status" value="reading" checked>Reading</label>
+      <label><input type="checkbox" name="status" value="read" checked>Read</label>
+    </fieldset>
+    <select name="genre" aria-label="Genre"><option value="">All genres</option></select>
+    <select name="pages" aria-label="Length">
+      <option value="">Any length</option><option value="200">Up to 200 pages</option><option value="350">Up to 350 pages</option>
+    </select>
+    <select name="sort" aria-label="Sort">
+      <option value="title">Sort: title</option><option value="author">Sort: author</option>
+      <option value="year">Sort: newest</option><option value="old">Sort: oldest</option>
+      <option value="rating">Sort: rating</option><option value="mine">Sort: my rating</option>
+    </select>
+  </form>
+
+  <main class="grid" id="grid"></main>
+
+  <dialog class="sheet" id="sheet"><div id="sheet-body"></div></dialog>
+
+  <footer class="foot">Book data and covers from <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a>.</footer>
+
+  <script src="js/notes-widget.js?v=4" data-site="book-library"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
