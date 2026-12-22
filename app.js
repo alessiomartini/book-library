@@ -22,7 +22,12 @@ let saveTimer;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const by = (b) => b.authors.join(', ');
-const original = (b) => (b.original_title && b.original_title.toLowerCase() !== b.title.toLowerCase() ? b.original_title : '');
+// Original title (e.g. of a translation), only when it adds something.
+const letters = (s) => s.toLowerCase().replace(/[^\p{L}\d]/gu, '');
+const original = (b) => {
+  const [o, t] = [letters(b.original_title || ''), letters(b.title)];
+  return o && !o.includes(t) && !t.includes(o) ? b.original_title : '';
+};
 
 async function load() {
   const json = (f) => fetch(f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -141,7 +146,7 @@ function openSheet(b) {
         <h2>${esc(b.title)}</h2>
         ${original(b) ? `<p class="orig">${esc(original(b))}</p>` : ''}
         <p><strong>${esc(by(b))}</strong></p>
-        <p class="muted">${[b.year && `first published ${b.year}`, b.pages && `${b.pages} pages`].filter(Boolean).join(' · ')}</p>
+        <p class="muted">${[b.year, b.pages && `${b.pages} pages`].filter(Boolean).join(' · ')}</p>
         ${b.genres.length ? `<ul class="chips">${b.genres.map((g) => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}
         ${b.rating ? `<p><strong>Open Library readers:</strong> ${b.rating}/5</p>` : ''}
         ${b.my_rating ? `<p><strong>Me:</strong> ${b.my_rating}/5</p>` : ''}

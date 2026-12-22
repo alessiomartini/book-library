@@ -37,12 +37,12 @@ def env():
 def slug(title):
     """Stable id: main title without subtitle, accents and punctuation."""
     main = re.split(r"[:(]| - ", title)[0]
-    plain = unicodedata.normalize("NFKD", main).encode("ascii", "ignore").decode().lower()
+    plain = unicodedata.normalize("NFKD", main.replace("’", "'")).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", plain).strip("-")
 
 
 def clean(title):
-    """Amazon product name -> title without subtitle, series and edition."""
+    """Product name -> title without subtitle, series and edition."""
     return re.split(r"\s*\(|: |, \d\w+ Edition|\. (?:Con Connect|Ediz)", title)[0].strip()
 
 
@@ -59,10 +59,11 @@ def unmojibake(s):  # Meta writes UTF-8 as latin-1
 
 def goodreads(text):
     for r in csv.DictReader(io.StringIO(text)):
-        yield {"title": re.sub(r"\s*\([^()]*#[^()]*\)$", "", r["Title"]), "author": r["Author"],
+        rating = int(float(r["My Rating"] or 0)) or None
+        yield {"title": clean(r["Title"]), "author": " ".join(r["Author"].split()),
                "isbn": re.sub(r"\D", "", r.get("ISBN13") or "") or None,
                "year": int(r["Original Publication Year"]) if (r.get("Original Publication Year") or "").isdigit() else None,
-               "status": SHELF.get(r["Exclusive Shelf"], "to read"), "my_rating": int(r["My Rating"] or 0) or None}
+               "status": "read" if rating else SHELF.get(r["Exclusive Shelf"], "to read"), "my_rating": rating, "sure": True}
 
 
 def amazon(path):
@@ -108,9 +109,11 @@ def main():
         if key in private:
             return
         old = books.setdefault(key, {"title": b["title"], "status": b["status"]})
-        if RANK[b["status"]] > RANK[old["status"]]:
+        if b.get("sure"):  # Goodreads: set by Alessio, wins over the guesses of the other sources
+            old.update(status=b["status"], sure=True)
+        elif not old.get("sure") and RANK[b["status"]] > RANK[old["status"]]:
             old["status"] = b["status"]
-        for k in ("author", "isbn", "year", "my_rating", "shelf", "instagram"):
+        for k in ("author", "isbn", "year", "my_rating", "manual", "instagram"):
             if b.get(k) and not old.get(k):
                 old[k] = b[k]
 
@@ -153,8 +156,8 @@ def main():
 
 if __name__ == "__main__":
     # self-check of the parsers that have no real export yet
-    row = next(goodreads('Title,Author,ISBN13,My Rating,Exclusive Shelf,Original Publication Year\n"Dune (Dune, #1)",Frank Herbert,"=""9780441013593""",5,read,1965\n'))
-    assert row == {"title": "Dune", "author": "Frank Herbert", "isbn": "9780441013593", "year": 1965, "status": "read", "my_rating": 5}, row
+    row = next(goodreads('Title,Author,ISBN13,My Rating,Exclusive Shelf,Original Publication Year\n"Dune (Dune, #1)",Frank Herbert,"=""9780441013593""",5.0,read,1965\n'))
+    assert row == {"title": "Dune", "author": "Frank Herbert", "isbn": "9780441013593", "year": 1965, "status": "read", "my_rating": 5, "sure": True}, row
     assert clean("Robin Hood (Wordsworth Classics)") == "Robin Hood"
     assert slug("Che cos'è la vita? La cellula") == "che-cos-e-la-vita-la-cellula"
     main()

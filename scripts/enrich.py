@@ -9,6 +9,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -47,23 +48,33 @@ def get(path, refresh=False, **params):
     return data
 
 
+def plain(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
 def find(b, refresh):
-    """(work, sure): by ISBN, then title + author, then title alone (not sure)."""
+    """(work, sure): by ISBN, then title + author; without an author, title alone if identical (not sure)."""
+    if b.get("manual"):  # known to match the wrong work
+        return None, False
     title = re.split(r"[:(]|\. ", b["title"])[0].strip()
     tries = [({"isbn": b["isbn"]}, True)] if b.get("isbn") else []
     if b.get("author"):
-        tries.append(({"title": title, "author": b["author"].split(";")[0].split(",")[0]}, True))
-    tries.append(({"title": title}, False))
+        author = b["author"].split(";")[0].split(",")[0]
+        # full title first: two books by one author can share the main title
+        tries += [({"title": t, "author": author}, True) for t in dict.fromkeys([b["title"].replace(":", ""), title])]
+    else:
+        tries.append(({"title": title}, False))
     for params, sure in tries:
         docs = get("/search.json", refresh, **params, limit=1, fields=FIELDS)["docs"]
-        if docs:
+        if docs and (sure or plain(docs[0]["title"]) in (plain(title), plain(b["title"]))):
             return docs[0], sure
     return None, False
 
 
 def enrich(b, refresh):
     w, sure = find(b, refresh)
-    out = {**b, "genres": [], "authors": [b["author"]] if b.get("author") else []}
+    out = {**b, "genres": [], "authors": [a.strip() for a in b["author"].split(";")] if b.get("author") else []}
     if not w:
         return out, None
     edition = (w.get("editions", {}).get("docs") or [{}])[0] if b.get("isbn") else {}
@@ -72,8 +83,8 @@ def enrich(b, refresh):
     text = text["value"] if isinstance(text, dict) else text
     subjects = " | ".join(w.get("subject", [])).lower()
     out.update(
-        authors=w.get("author_name", [])[:3] if not b.get("author") else [a.strip() for a in b["author"].split(";")],
-        original_title=w["title"], year=b.get("year") or w.get("first_publish_year"),
+        authors=out["authors"] or list(dict.fromkeys(w.get("author_name", [])))[:3],
+        original_title=" ".join(w["title"].split()), year=b.get("year") or w.get("first_publish_year"),
         pages=w.get("number_of_pages_median"),
         cover=f"https://covers.openlibrary.org/b/id/{cover}-M.jpg" if cover and cover > 0 else None,
         genres=[g for g, rx in GENRES if re.search(rx, subjects)][:4],
@@ -97,7 +108,10 @@ def main():
             missing.append(b["title"])
         elif key in by_work:  # same work from two sources (e.g. Italian and English edition)
             old = by_work[key]
-            old["status"] = max(old["status"], book["status"], key=RANK.get)
+            if bool(old.get("sure")) == bool(book.get("sure")):
+                old["status"] = max(old["status"], book["status"], key=RANK.get)
+            elif book.get("sure"):
+                old.update(status=book["status"], sure=True)
             old["my_rating"] = old.get("my_rating") or book.get("my_rating")
             print("  merged:", b["title"], "->", old["title"])
             continue

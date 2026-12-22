@@ -10,7 +10,7 @@ Single file for the project's future and past, read by Projects Overview
 - [x] Import from Amazon (orders and lists) and books added by hand; covers and details from Open Library
 - [ ] Alessio reviews the list of titles, then the data and the site go online
 - [ ] `site-notes` deploy with `book-library` in `SITES`, then try the Feedback button
-- [ ] Goodreads import (parser ready, export missing)
+- [x] Goodreads import (84 books, 2026-12-22); its status and rating win over the other sources
 - [ ] Instagram saved collection of books (parser ready, new export requested)
 - [ ] Alessio corrects the "maybe read" statuses
 
@@ -21,6 +21,8 @@ Single file for the project's future and past, read by Projects Overview
 
 ## Decisions and things tried
 Open Library instead of Google Books: no key, no daily quota (Google Books without a key answers 429).
+A title without author is accepted only if identical: the first try matched unrelated books. Known limits: the year can be
+that of an edition, about a third of the books have no cover.
 Its subjects are free text, so the genres are a fixed list of keywords in `enrich.py`: approximate.
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
