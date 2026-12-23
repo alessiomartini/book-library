@@ -141,6 +141,15 @@
   "author": "Maurice Leblanc"
  },
  {
+  "id": "attached",
+  "title": "Attached",
+  "status": "to read",
+  "sure": true,
+  "author": "Amir Levine",
+  "isbn": "9781585428489",
+  "year": 2010
+ },
+ {
   "id": "basic-algebra-i",
   "title": "Basic Algebra I",
   "status": "to read",
@@ -848,6 +857,15 @@
   "isbn": "9781108792899"
  },
  {
+  "id": "mating-in-captivity",
+  "title": "Mating in Captivity",
+  "status": "to read",
+  "sure": true,
+  "author": "Esther Perel",
+  "isbn": "9780060753641",
+  "year": 2006
+ },
+ {
   "id": "meditations",
   "title": "Meditations",
   "status": "to read",
@@ -933,6 +951,15 @@
   "author": "Aristotle"
  },
  {
+  "id": "polysecure",
+  "title": "Polysecure",
+  "status": "reading",
+  "sure": true,
+  "author": "Jessica Fern",
+  "isbn": "9781944934989",
+  "year": 2020
+ },
+ {
   "id": "principia",
   "title": "Principia",
   "status": "to read",
@@ -1016,6 +1043,15 @@
   "title": "Robinson Crusoe",
   "status": "maybe read",
   "isbn": "1853260452"
+ },
+ {
+  "id": "running-on-empty",
+  "title": "Running on Empty",
+  "status": "to read",
+  "sure": true,
+  "author": "Jonice Webb",
+  "isbn": "9781614482420",
+  "year": 2012
  },
  {
   "id": "sapiens",
@@ -1172,6 +1208,15 @@
   "id": "the-entropy-trap",
   "title": "The Entropy Trap",
   "status": "to read"
+ },
+ {
+  "id": "the-ethical-slut",
+  "title": "The Ethical Slut",
+  "status": "read",
+  "sure": true,
+  "author": "Dossie Easton",
+  "isbn": "9781890159016",
+  "year": 1997
  },
  {
   "id": "the-feynman-lectures-on-physics-vol-i",

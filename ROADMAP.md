@@ -27,5 +27,5 @@ Its subjects are free text, so the genres are a fixed list of keywords in `enric
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
 ## Log
-- 2026-12-23: 184 books published, GitHub Pages on
+- 2026-12-23: 189 books published, GitHub Pages on
 - 2026-12-22: project started: import, enrichment and site
