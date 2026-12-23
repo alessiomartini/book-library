@@ -1,0 +1,288 @@
+[
+ {
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Sun Also Rises",
+  "author": "Ernest Hemingway",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Selfish Gene",
+  "author": "Richard Dawkins",
+  "status": "maybe read"
+ },
+ {
+  "title": "Siddartha",
+  "author": "Hermann Hesse",
+  "status": "maybe read"
+ },
+ {
+  "title": "Sapiens. A Graphic History",
+  "manual": true,
+  "author": "Yuval Noah Harari",
+  "status": "maybe read"
+ },
+ {
+  "title": "Conversations with Friends",
+  "author": "Sally Rooney",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Republic",
+  "author": "Plato",
+  "status": "maybe read"
+ },
+ {
+  "title": "Politics",
+  "author": "Aristotle",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Count of Monte Cristo",
+  "author": "Alexandre Dumas",
+  "status": "maybe read"
+ },
+ {
+  "title": "Meditations",
+  "author": "Marcus Aurelius",
+  "status": "maybe read"
+ },
+ {
+  "title": "On Killing",
+  "author": "Dave Grossman",
+  "status": "maybe read"
+ },
+ {
+  "title": "Il gorilla ce l'ha piccolo",
+  "author": "Vincenzo Venuto",
+  "status": "maybe read"
+ },
+ {
+  "title": "Guns, Germs, and Steel",
+  "author": "Jared Diamond",
+  "status": "maybe read"
+ },
+ {
+  "title": "A Happy Death",
+  "author": "Albert Camus",
+  "status": "maybe read"
+ },
+ {
+  "title": "Che cos'è la matematica?",
+  "author": "Richard Courant; Herbert Robbins",
+  "status": "maybe read"
+ },
+ {
+  "title": "Scale",
+  "author": "Geoffrey West",
+  "status": "reading"
+ },
+ {
+  "title": "An African History of Africa",
+  "author": "Zeinab Badawi",
+  "status": "maybe read"
+ },
+ {
+  "title": "Worlds Together, Worlds Apart",
+  "author": "Robert Tignor; Jeremy Adelman",
+  "status": "maybe read"
+ },
+ {
+  "title": "La forza del destino",
+  "author": "Christopher Duggan",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Oxford Handbook of the Italian Economy Since Unification",
+  "author": "Gianni Toniolo",
+  "status": "maybe read"
+ },
+ {
+  "title": "Understanding Power",
+  "author": "Noam Chomsky",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Elements of Moral Philosophy",
+  "author": "James Rachels",
+  "status": "maybe read"
+ },
+ {
+  "title": "Homo sapiens. Le nuove storie dell'evoluzione umana",
+  "manual": true,
+  "author": "Telmo Pievani",
+  "status": "maybe read"
+ },
+ {
+  "title": "The Book of Alternative Data",
+  "author": "Alexander Denev; Saeed Amen",
+  "status": "to read"
+ },
+ {
+  "title": "Machine Learning for Asset Managers",
+  "author": "Marcos López de Prado",
+  "status": "to read"
+ },
+ {
+  "title": "Anarchy Works",
+  "author": "Peter Gelderloos",
+  "status": "to read"
+ },
+ {
+  "title": "Determined",
+  "author": "Robert M. Sapolsky",
+  "status": "to read"
+ },
+ {
+  "title": "Fischer Black and the Revolutionary Idea of Finance",
+  "author": "Perry Mehrling",
+  "status": "to read"
+ },
+ {
+  "title": "The New Lombard Street",
+  "author": "Perry Mehrling",
+  "status": "to read"
+ },
+ {
+  "title": "Social Physics",
+  "author": "Alex Pentland",
+  "status": "to read"
+ },
+ {
+  "title": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "status": "to read"
+ },
+ {
+  "title": "The Sign of Four",
+  "author": "Arthur Conan Doyle",
+  "status": "to read"
+ },
+ {
+  "title": "The Valley of Fear",
+  "author": "Arthur Conan Doyle",
+  "status": "to read"
+ },
+ {
+  "title": "A Study in Scarlet",
+  "author": "Arthur Conan Doyle",
+  "status": "to read"
+ },
+ {
+  "title": "Trades, Quotes and Prices",
+  "author": "Jean-Philippe Bouchaud",
+  "status": "to read"
+ },
+ {
+  "title": "Bayesian Probability for Babies",
+  "author": "Chris Ferrie",
+  "status": "to read"
+ },
+ {
+  "title": "White Nights",
+  "author": "Fyodor Dostoevsky",
+  "status": "to read"
+ },
+ {
+  "title": "Eleanor Oliphant Is Completely Fine",
+  "author": "Gail Honeyman",
+  "status": "to read"
+ },
+ {
+  "title": "Brutta",
+  "author": "Giulia Blasi",
+  "status": "to read"
+ },
+ {
+  "title": "Options, Futures and Other Derivatives",
+  "author": "John C. Hull",
+  "status": "to read"
+ },
+ {
+  "title": "Trading and Exchanges",
+  "author": "Larry Harris",
+  "status": "to read"
+ },
+ {
+  "title": "Lo strano caso del cane ucciso a mezzanotte",
+  "author": "Mark Haddon",
+  "status": "to read"
+ },
+ {
+  "title": "A Connecticut Yankee in King Arthur's Court",
+  "author": "Mark Twain",
+  "status": "to read"
+ },
+ {
+  "title": "Arsène Lupin, gentleman-cambrioleur",
+  "author": "Maurice Leblanc",
+  "status": "to read"
+ },
+ {
+  "title": "The Lonely City",
+  "author": "Olivia Laing",
+  "status": "to read"
+ },
+ {
+  "title": "Statistical Rethinking",
+  "author": "Richard McElreath",
+  "status": "to read"
+ },
+ {
+  "title": "Noi due ci apparteniamo",
+  "author": "Roberto Saviano",
+  "status": "to read"
+ },
+ {
+  "title": "Intermezzo",
+  "author": "Sally Rooney",
+  "status": "to read"
+ },
+ {
+  "title": "Together",
+  "author": "Vivek Murthy",
+  "status": "to read"
+ },
+ {
+  "title": "The Rosie Project",
+  "author": "Graeme Simsion",
+  "status": "maybe read"
+ },
+ {
+  "title": "I Am Malala",
+  "author": "Malala Yousafzai",
+  "status": "maybe read"
+ },
+ {
+  "title": "Cavalleria rusticana ed altre novelle",
+  "author": "Giovanni Verga",
+  "status": "maybe read"
+ },
+ {
+  "title": "L'uomo, la bestia e la virtù",
+  "author": "Luigi Pirandello",
+  "status": "maybe read"
+ },
+ {
+  "title": "I Promessi Sposi",
+  "author": "Alessandro Manzoni",
+  "status": "maybe read"
+ },
+ {
+  "title": "Econophysics and Financial Economics",
+  "author": "Franck Jovanovic; Christophe Schinckus",
+  "status": "to read"
+ },
+ {
+  "title": "Anarchy and the Law",
+  "author": "Edward Stringham",
+  "status": "to read"
+ },
+ {
+  "title": "The Entropy Trap",
+  "status": "to read"
+ }
+]

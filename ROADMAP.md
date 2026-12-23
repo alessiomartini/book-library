@@ -8,7 +8,7 @@ Single file for the project's future and past, read by Projects Overview
 ## MVP
 - [x] Site: grid, filters, sheet per book, light/dark theme, status editable from the site
 - [x] Import from Amazon (orders and lists) and books added by hand; covers and details from Open Library
-- [ ] Alessio reviews the list of titles, then the data and the site go online
+- [x] List of titles approved by Alessio; data and site online: https://alessiomartini.github.io/book-library/
 - [ ] `site-notes` deploy with `book-library` in `SITES`, then try the Feedback button
 - [x] Goodreads import (84 books, 2026-12-22); its status and rating win over the other sources
 - [ ] Instagram saved collection of books (parser ready, new export requested)
@@ -27,4 +27,5 @@ Its subjects are free text, so the genres are a fixed list of keywords in `enric
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
 ## Log
+- 2026-12-23: 184 books published, GitHub Pages on
 - 2026-12-22: project started: import, enrichment and site
