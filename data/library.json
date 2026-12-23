@@ -429,6 +429,29 @@
   }
  },
  {
+  "id": "attached",
+  "title": "Attached",
+  "status": "to read",
+  "sure": true,
+  "author": "Amir Levine",
+  "isbn": "9781585428489",
+  "year": 2010,
+  "genres": [
+   "Psychology"
+  ],
+  "authors": [
+   "Amir Levine"
+  ],
+  "original_title": "Attached",
+  "pages": 294,
+  "cover": "https://covers.openlibrary.org/b/id/8620497-M.jpg",
+  "rating": 3.8,
+  "overview": "Introduces the theory of adult attachment as an advanced relationship science that can enable individuals to find and sustain love, offering insight into the roles of genetics and early family life in how people approach relationships.",
+  "links": {
+   "openlibrary": "https://openlibrary.org/works/OL16929630W"
+  }
+ },
+ {
   "id": "basic-algebra-i",
   "title": "Basic Algebra I",
   "status": "to read",
@@ -2257,6 +2280,30 @@
   }
  },
  {
+  "id": "mating-in-captivity",
+  "title": "Mating in Captivity",
+  "status": "to read",
+  "sure": true,
+  "author": "Esther Perel",
+  "isbn": "9780060753641",
+  "year": 2006,
+  "genres": [
+   "Psychology",
+   "Fiction"
+  ],
+  "authors": [
+   "Esther Perel"
+  ],
+  "original_title": "Mating in Captivity",
+  "pages": 272,
+  "cover": "https://covers.openlibrary.org/b/id/14558793-M.jpg",
+  "rating": 3.9,
+  "overview": "Why does great sex so often fade for couples who claim to love each other as much as ever? Can we want what we already have?  Why does the transition to parenthood so often spell erotic disaster?  Does good intimacy always make for good sex?\r\n\r\nEther Perel takes on these tough questions, grappling with the obstacles and anxieties that arise when our quest for secure love conflicts with our pursuit of passion. She invites us to explore the paradoxical union of domesticity and sexual desire, and explains what it takes to bring lust home.\r\n\r\nIn her twenty years of clinical experience, Perel has treated hundreds of couples whose home lives are empty of passion. They describe relationships that are open and loving, yet sexually dull. What is going on?\r\n\r\nIn this explosively original book, Perel explains that our cultural penchant for equality, togetherness, and absolute candor is antithetical to erotic desire for both men and women. Sexual excitement doesn't always play by the rules of good citizenship. It is politically incorrect. It thrives on power plays, unfair advantages, and the space between self and other. More exciting, playful, even poetic sex is possible, but first we must kick egalitarian ideals and emotional housekeeping out of our bedrooms.While Mating in Captivity shows why the domestic realm can feel like a cage, Perel's take on bedroom dynamics promises to liberate, enchant, and provoke. Flinging the doors open on erotic life and domesticity, she invites us to put",
+  "links": {
+   "openlibrary": "https://openlibrary.org/works/OL275862W"
+  }
+ },
+ {
   "id": "meditations",
   "title": "Meditations",
   "status": "to read",
@@ -2479,6 +2526,29 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL41438445W"
+  }
+ },
+ {
+  "id": "polysecure",
+  "title": "Polysecure",
+  "status": "reading",
+  "sure": true,
+  "author": "Jessica Fern",
+  "isbn": "9781944934989",
+  "year": 2020,
+  "genres": [
+   "Philosophy"
+  ],
+  "authors": [
+   "Jessica Fern"
+  ],
+  "original_title": "Polysecure",
+  "pages": 288,
+  "cover": "https://covers.openlibrary.org/b/id/12767298-M.jpg",
+  "rating": null,
+  "overview": "A practical translation of the principles of attachment theory to non-monogamous relationships.\r\nAttachment theory has entered the mainstream, but most discussions focus on how we can cultivate secure monogamous relationships. What if, like many people, you're striving for secure, happy attachments with more than one partner?\r\n\r\nPolyamorous psychotherapist Jessica Fern breaks new ground by extending attachment theory into the realm of consensual non-monogamy. Using her nested model of attachment and trauma, she expands our understanding of how emotional experiences can influence our relationships. Then, she sets out six specific strategies to help you move toward secure attachments in your multiple relationships.\r\n*Polysecure* is both a trailblazing theoretical treatise and a practical guide. It provides non-monogamous people with a new set of tools to navigate the complexities of multiple loving relationships, and offers radical new concepts that are sure to influence the conversation about attachment theory.",
+  "links": {
+   "openlibrary": "https://openlibrary.org/works/OL21678485W"
   }
  },
  {
@@ -2711,6 +2781,29 @@
   "overview": "During one of his several adventurous voyages in the 1600's, an Englishman becomes the sole survivor of a shipwreck and lives for nearly thirty years on a deserted island.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL45089W"
+  }
+ },
+ {
+  "id": "running-on-empty",
+  "title": "Running on Empty",
+  "status": "to read",
+  "sure": true,
+  "author": "Jonice Webb",
+  "isbn": "9781614482420",
+  "year": 2012,
+  "genres": [
+   "Psychology"
+  ],
+  "authors": [
+   "Jonice Webb"
+  ],
+  "original_title": "Running on empty",
+  "pages": 228,
+  "cover": "https://covers.openlibrary.org/b/id/15273303-M.jpg",
+  "rating": null,
+  "overview": "\"This book is not about what happened to you as a child; it's about what failed to happen for you as a child. It's an extremely subtle, almost invisible factor called emotional neglect, and it disrupts one's life in untold ways. Psychologist Jonice Webb, PhD shows how emotional neglect in childhood has an insidious effect on us as adults, causing us to struggle with self-discipline and self-care, or to feel unworthy, disconnected, and unfulfilled. People experience childhood emotional neglect to varying degrees--from a few subtle but important events to an entire childhood that's defined by it. This is the first book to give it a name and delve into the profound and often perplexing ways it influences our adult satisfaction and happiness.\"--",
+  "links": {
+   "openlibrary": "https://openlibrary.org/works/OL20002052W"
   }
  },
  {
@@ -3117,6 +3210,29 @@
   "status": "to read",
   "genres": [],
   "authors": []
+ },
+ {
+  "id": "the-ethical-slut",
+  "title": "The Ethical Slut",
+  "status": "read",
+  "sure": true,
+  "author": "Dossie Easton",
+  "isbn": "9781890159016",
+  "year": 1997,
+  "genres": [
+   "Philosophy"
+  ],
+  "authors": [
+   "Dossie Easton"
+  ],
+  "original_title": "The Ethical Slut",
+  "pages": 296,
+  "cover": "https://covers.openlibrary.org/b/id/938291-M.jpg",
+  "rating": 4.4,
+  "overview": "> The guide of choice for people curious to move beyond conventional monogamy, and for anyone interested in learning better skills for love, sex, and intimacy, *The Ethical Slut* will open you up to the adventure and freedom that comes from redefining the way you relate to the adventure and freedom that comes from redefining the way you relate to friends and lovers. Janet W. Hardy and Dossie Easton offer the techniques, skills, and ideals they have developed for practicing successful and ethical polyamory through open communication, emotional honest, and managing jealousy. This updated and expanded edition includes more than fifteen practical exercises, new topics such as consent and overcoming sexual shame, tributes to poly pioneers, and interviews with contemporary sluts who are making this way of loving a reality. Whether you're a card-carrying slut or just testing the waters, you'll learn how to find your desires and discover romance and friendship beyond your dreams. — Back cover of the 3rd edition",
+  "links": {
+   "openlibrary": "https://openlibrary.org/works/OL8801164W"
+  }
  },
  {
   "id": "the-feynman-lectures-on-physics-vol-i",
