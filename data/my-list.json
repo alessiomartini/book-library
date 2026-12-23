@@ -922,6 +922,13 @@
   "year": 1995
  },
  {
+  "id": "on-the-abolition-of-all-political-parties",
+  "title": "On the Abolition of All Political Parties",
+  "status": "to read",
+  "author": "Simone Weil",
+  "instagram": "https://www.instagram.com/reel/DcBGuuiuw_2/"
+ },
+ {
   "id": "options-futures-and-other-derivatives",
   "title": "Options, Futures and Other Derivatives",
   "status": "reading",
@@ -1270,6 +1277,13 @@
   "isbn": "1471111237"
  },
  {
+  "id": "the-myth-of-sisyphus",
+  "title": "The Myth of Sisyphus",
+  "status": "to read",
+  "author": "Albert Camus",
+  "instagram": "https://www.instagram.com/reel/DdrAFlZORyJ/"
+ },
+ {
   "id": "the-new-lombard-street",
   "title": "The New Lombard Street",
   "status": "to read",
@@ -1367,7 +1381,8 @@
   "status": "to read",
   "sure": true,
   "author": "Friedrich Nietzsche",
-  "year": 1883
+  "year": 1883,
+  "instagram": "https://www.instagram.com/reel/Dd32dTVO4sT/"
  },
  {
   "id": "together",
@@ -1406,6 +1421,13 @@
   "title": "Verso una società senza padre",
   "status": "to read",
   "author": "Alexander Mitscherlich"
+ },
+ {
+  "id": "what-money-can-t-buy",
+  "title": "What Money Can't Buy",
+  "status": "to read",
+  "author": "Michael J. Sandel",
+  "instagram": "https://www.instagram.com/reel/DgKPmR3RTD0/"
  },
  {
   "id": "white-nights",

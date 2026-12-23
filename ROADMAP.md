@@ -11,7 +11,7 @@ Single file for the project's future and past, read by Projects Overview
 - [x] List of titles approved by Alessio; data and site online: https://alessiomartini.github.io/book-library/
 - [ ] `site-notes` deploy with `book-library` in `SITES`, then try the Feedback button
 - [x] Goodreads import (84 books, 2026-12-22); its status and rating win over the other sources
-- [ ] Instagram saved collection of books (parser ready, new export requested)
+- [x] Instagram saved collection of books (10 posts, 4 about a specific book)
 - [ ] Alessio corrects the "maybe read" statuses
 
 ## Ideas
@@ -27,5 +27,6 @@ Its subjects are free text, so the genres are a fixed list of keywords in `enric
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
 ## Log
+- 2026-12-23: Instagram import: 3 books added (Weil, Camus, Sandel), 1 post linked to a book already there; titles inferred from the captions
 - 2026-12-23: 189 books published, GitHub Pages on
 - 2026-12-22: project started: import, enrichment and site
