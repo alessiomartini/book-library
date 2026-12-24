@@ -28,6 +28,7 @@ Its subjects are free text, so the genres are a fixed list of keywords in `enric
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
 ## Log
+- 2026-12-24: note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-12-24: 67 missing covers added (`data/covers.json`)
 - 2026-12-23: Instagram import: 3 books added (Weil, Camus, Sandel), 1 post linked to a book already there; titles inferred from the captions
 - 2026-12-23: 189 books published, GitHub Pages on
