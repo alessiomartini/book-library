@@ -99,9 +99,11 @@ def enrich(b, refresh):
 def main():
     refresh = "--refresh" in sys.argv
     mine = json.load(open(os.path.join(ROOT, "data", "my-list.json"), encoding="utf-8"))
+    covers = json.load(open(os.path.join(ROOT, "data", "covers.json"), encoding="utf-8"))  # {id: url}, chosen by hand
     lib, by_work, missing = [], {}, []
     for i, b in enumerate(mine, 1):
         book, key = enrich(b, refresh)
+        book["cover"] = covers.get(b["id"]) or book.get("cover")
         if i % 20 == 0:
             print(f"{i}/{len(mine)}", flush=True)
         if not key:
@@ -120,6 +122,7 @@ def main():
         lib.append(book)
     json.dump(lib, open(os.path.join(ROOT, "data", "library.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"library.json: {len(lib)} books, {sum(1 for b in lib if b.get('cover'))} covers, {sum(1 for b in lib if b.get('check'))} to check")
+    print("no cover (add it to data/covers.json):", [b["id"] for b in lib if not b.get("cover")])
     print("not found:", missing)
 
 

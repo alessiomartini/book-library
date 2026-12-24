@@ -22,11 +22,13 @@ Single file for the project's future and past, read by Projects Overview
 ## Decisions and things tried
 Open Library instead of Google Books: no key, no daily quota (Google Books without a key answers 429).
 A title without author is accepted only if identical: the first try matched unrelated books. Known limits: the year can be
-that of an edition, about a third of the books have no cover.
+that of an edition, and Open Library has no cover for about a third of the books: those are chosen by hand in
+`data/covers.json` ({id: url}); `enrich.py` lists the books still without one.
 Its subjects are free text, so the genres are a fixed list of keywords in `enrich.py`: approximate.
 A bought book is "maybe read": some were gifts and an order does not say whether it was read.
 
 ## Log
+- 2026-12-24: 67 missing covers added (`data/covers.json`)
 - 2026-12-23: Instagram import: 3 books added (Weil, Camus, Sandel), 1 post linked to a book already there; titles inferred from the captions
 - 2026-12-23: 189 books published, GitHub Pages on
 - 2026-12-22: project started: import, enrichment and site
