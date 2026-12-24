@@ -22,12 +22,9 @@ let saveTimer;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const by = (b) => b.authors.join(', ');
-// Original title (e.g. of a translation), only when it adds something.
-const letters = (s) => s.toLowerCase().replace(/[^\p{L}\d]/gu, '');
-const original = (b) => {
-  const [o, t] = [letters(b.original_title || ''), letters(b.title)];
-  return o && !o.includes(t) && !t.includes(o) ? b.original_title : '';
-};
+// Title in the original language; for translated books the title of Alessio's edition goes below it.
+const name = (b) => b.original_title || b.title;
+const edition = (b) => (b.original_title ? b.title : '');
 
 async function load() {
   const json = (f) => fetch(f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -54,7 +51,7 @@ function filtered() {
     (!statuses.length || statuses.includes(b.status)) &&
     (!f.genre || b.genres.includes(f.genre)) &&
     (!f.pages || (b.pages && b.pages <= +f.pages)))
-    .sort((a, b) => order(a, b) || a.title.localeCompare(b.title));
+    .sort((a, b) => order(a, b) || name(a).localeCompare(name(b)));
 }
 
 function setStatus(id, status) {
@@ -113,7 +110,7 @@ const BADGE = {
   reading: '<span class="status s-now">Reading</span>',
   'maybe read': '<span class="status s-maybe">Maybe read</span>',
 };
-const cover = (b) => (b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : esc(b.title));
+const cover = (b) => (b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : `<span dir="auto">${esc(name(b))}</span>`);
 
 function render() {
   const list = filtered();
@@ -126,7 +123,8 @@ function render() {
         ${b.check ? '<span class="badge check" title="Matched by title only, to be confirmed">?</span>' : ''}
         ${cover(b)}
       </div>
-      <div class="name">${esc(b.title)}</div>
+      <div class="name" dir="auto">${esc(name(b))}</div>
+      ${edition(b) ? `<div class="en"><i>${esc(edition(b))}</i></div>` : ''}
       <div class="en">${esc(by(b))}</div>
       <div class="meta">${[b.year, b.pages && `${b.pages} p.`, b.rating && `★ ${b.rating}`, b.my_rating && `me ${b.my_rating}/5`].filter(Boolean).join(' · ')}</div>
     </button>
@@ -143,8 +141,8 @@ function openSheet(b) {
     <div class="sheet-head">
       <div class="poster">${cover(b)}</div>
       <div>
-        <h2>${esc(b.title)}</h2>
-        ${original(b) ? `<p class="orig">${esc(original(b))}</p>` : ''}
+        <h2 dir="auto">${esc(name(b))}</h2>
+        ${edition(b) ? `<p class="orig">${esc(edition(b))}</p>` : ''}
         <p><strong>${esc(by(b))}</strong></p>
         <p class="muted">${[b.year, b.pages && `${b.pages} pages`].filter(Boolean).join(' · ')}</p>
         ${b.genres.length ? `<ul class="chips">${b.genres.map((g) => `<li>${esc(g)}</li>`).join('')}</ul>` : ''}

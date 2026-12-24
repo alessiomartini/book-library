@@ -16,7 +16,6 @@
   "authors": [
    "George Orwell"
   ],
-  "original_title": "1984",
   "pages": 314,
   "cover": "https://covers.openlibrary.org/b/id/15254955-M.jpg",
   "rating": 4.3,
@@ -35,7 +34,6 @@
   "authors": [
    "Charles Dickens"
   ],
-  "original_title": "Christmas Carol and Other Stories",
   "year": 2017,
   "pages": 120,
   "cover": "https://covers.openlibrary.org/b/id/13296994-M.jpg",
@@ -57,7 +55,6 @@
   "authors": [
    "Mark Twain"
   ],
-  "original_title": "A Connecticut Yankee in King Arthur's Court",
   "year": 1889,
   "pages": 397,
   "cover": "https://covers.openlibrary.org/b/id/9168732-M.jpg",
@@ -82,7 +79,6 @@
    "Gianfranco Pradisi",
    "Alberto Zaffaroni"
   ],
-  "original_title": "A Guide to Mathematical Methods for Physicists",
   "year": 2017,
   "pages": 314,
   "cover": "https://covers.openlibrary.org/b/id/13652838-M.jpg",
@@ -104,7 +100,6 @@
    "Gianfranco Pradisi",
    "Alberto Zaffaroni"
   ],
-  "original_title": "Guide to Mathematical Methods for Physicists, a",
   "year": 2018,
   "pages": 308,
   "cover": "https://www.ibs.it/images/9781786347046_0_0_536_0_75.jpg",
@@ -123,7 +118,6 @@
   "authors": [
    "Albert Camus"
   ],
-  "original_title": "A Happy Death. Translated from the French by Richard Howard. Afterword and Notes",
   "year": 1972,
   "pages": null,
   "cover": "https://www.ibs.it/images/9780679764007_0_0_536_0_75.jpg",
@@ -131,7 +125,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL33690513W"
-  }
+  },
+  "original_title": "La Mort heureuse"
  },
  {
   "id": "a-study-in-scarlet",
@@ -145,7 +140,6 @@
   "authors": [
    "Arthur Conan Doyle"
   ],
-  "original_title": "A Study in Scarlet",
   "year": 1887,
   "pages": 162,
   "cover": "https://covers.openlibrary.org/b/id/13405534-M.jpg",
@@ -168,6 +162,7 @@
   "authors": [
    "Amélie Nothomb"
   ],
+  "original_title": "Acide sulfurique",
   "cover": "https://www.ibs.it/images/9788888700533_0_0_536_0_75.jpg"
  },
  {
@@ -179,7 +174,6 @@
   "authors": [
    "Martin Hewings"
   ],
-  "original_title": "Advanced Grammar in Use Book with Answers",
   "year": 2013,
   "pages": 303,
   "cover": "https://covers.openlibrary.org/b/id/7859166-M.jpg",
@@ -205,7 +199,6 @@
   "authors": [
    "Erica Benner"
   ],
-  "original_title": "Adventures in Democracy",
   "pages": 224,
   "cover": "https://www.ibs.it/images/9780241609750_0_0_536_0_75.jpg",
   "rating": null,
@@ -225,7 +218,6 @@
   "authors": [
    "Lewis Carroll"
   ],
-  "original_title": "Alice in Wonderland (Alice's Adventures in Wonderland / Through the Looking Glass / Phantasmagoria / A Sea Dirge / Poeta fit, non nascitur /The Hunting of the Snark / A Tangled Tale)",
   "year": 1934,
   "pages": 295,
   "cover": "https://covers.openlibrary.org/b/id/14544739-M.jpg",
@@ -251,7 +243,6 @@
    "Kai Bird",
    "Martin J. Sherwin"
   ],
-  "original_title": "American Prometheus",
   "year": 2005,
   "pages": 721,
   "cover": "https://covers.openlibrary.org/b/id/229635-M.jpg",
@@ -270,7 +261,6 @@
   "authors": [
    "Zeinab Badawi"
   ],
-  "original_title": "An African History of Africa: From the Dawn of Humanity to Independence",
   "year": 2024,
   "pages": null,
   "cover": "https://www.ibs.it/images/9780753560129_0_0_536_0_75.jpg",
@@ -291,7 +281,6 @@
   "authors": [
    "William M. Boothby"
   ],
-  "original_title": "An introduction to differentiable manifolds and Riemannian geometry",
   "year": 1975,
   "pages": 424,
   "cover": "https://covers.openlibrary.org/b/id/79492-M.jpg",
@@ -314,7 +303,6 @@
   "authors": [
    "Enrico Giusti"
   ],
-  "original_title": "Analisi matematica",
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/14815115-M.jpg",
   "rating": null,
@@ -334,7 +322,6 @@
   "authors": [
    "Terence Tao"
   ],
-  "original_title": "Analysis",
   "year": 2009,
   "pages": 457,
   "cover": "https://covers.openlibrary.org/b/id/8002594-M.jpg",
@@ -355,7 +342,6 @@
   "authors": [
    "Terence Tao"
   ],
-  "original_title": "Analysis II",
   "year": 2016,
   "pages": 219,
   "cover": "https://covers.openlibrary.org/b/id/10613540-M.jpg",
@@ -374,7 +360,6 @@
   "authors": [
    "Edward Stringham"
   ],
-  "original_title": "Anarchy and the Law",
   "year": 2007,
   "pages": 712,
   "cover": "https://covers.openlibrary.org/b/id/4713397-M.jpg",
@@ -398,7 +383,6 @@
   "authors": [
    "Peter Gelderloos"
   ],
-  "original_title": "Anarchy Works",
   "pages": 276,
   "cover": "https://covers.openlibrary.org/b/id/15144274-M.jpg",
   "rating": null,
@@ -419,7 +403,6 @@
   "authors": [
    "Maurice Leblanc"
   ],
-  "original_title": "Arsène Lupin, gentleman-cambrioleur",
   "year": 1907,
   "pages": 211,
   "cover": "https://covers.openlibrary.org/b/id/10399747-M.jpg",
@@ -443,7 +426,6 @@
   "authors": [
    "Amir Levine"
   ],
-  "original_title": "Attached",
   "pages": 294,
   "cover": "https://covers.openlibrary.org/b/id/8620497-M.jpg",
   "rating": 3.8,
@@ -464,7 +446,6 @@
   "authors": [
    "Nathan Jacobson"
   ],
-  "original_title": "Basic algebra",
   "year": 1974,
   "pages": 583,
   "cover": "https://covers.openlibrary.org/b/id/12513184-M.jpg",
@@ -486,7 +467,6 @@
   "authors": [
    "Nathan Jacobson"
   ],
-  "original_title": "Basic algebra II - 2. edición",
   "year": 2009,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/8084150-M.jpg",
@@ -505,7 +485,6 @@
   "authors": [
    "Chris Ferrie"
   ],
-  "original_title": "Bayesian Probability for Babies",
   "year": 2019,
   "pages": 24,
   "cover": "https://www.ibs.it/images/9781492680796_0_0_536_0_75.jpg",
@@ -527,7 +506,6 @@
   "authors": [
    "Geoffrey L. Cohen"
   ],
-  "original_title": "Belonging",
   "pages": 448,
   "cover": "https://covers.openlibrary.org/b/id/13136247-M.jpg",
   "rating": null,
@@ -548,7 +526,6 @@
   "authors": [
    "Arthur Conan Doyle"
   ],
-  "original_title": "The Best of Sherlock Holmes [20 stories]",
   "year": 1998,
   "pages": 397,
   "cover": "https://covers.openlibrary.org/b/id/12501891-M.jpg",
@@ -578,7 +555,6 @@
   "authors": [
    "Giovanni Verga"
   ],
-  "original_title": "Cavalleria rusticana ed altre novelle di G. Verga",
   "year": 1900,
   "pages": 265,
   "cover": "https://www.ibs.it/images/9788871007533_0_0_536_0_75.jpg",
@@ -605,14 +581,14 @@
    "Richard Courant",
    "Herbert Robbins"
   ],
-  "original_title": "What is mathematics?",
   "pages": 521,
   "cover": "https://covers.openlibrary.org/b/id/14575529-M.jpg",
   "rating": 3.7,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL811195W"
-  }
+  },
+  "original_title": "What Is Mathematics?"
  },
  {
   "id": "che-cos-e-la-vita-la-cellula-vivente-dal-punto-di-vista-fisico",
@@ -632,14 +608,14 @@
   "authors": [
    "Erwin Schrödinger"
   ],
-  "original_title": "What is life? The physical aspect of the living cell",
   "pages": 178,
   "cover": "https://covers.openlibrary.org/b/id/12060992-M.jpg",
   "rating": 4.4,
   "overview": "What Is Life? is a 1944 non-fiction science book written for the lay reader by physicist Erwin Schrödinger. The book was based on a course of public lectures delivered by Schrödinger in February 1943 at Trinity College, Dublin. Schrödinger's lecture focused on one important question: \"how can the events in space and time which take place within the spatial boundary of a living organism be accounted for by physics and chemistry?\" In the book, Schrödinger introduced the idea of an \"aperiodic crystal\" that contained genetic information in its configuration of covalent chemical bonds. In the 1950s, this idea stimulated enthusiasm for discovering the genetic molecule and would give both Francis Crick and James Watson initial inspiration in their research.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL1210514W"
-  }
+  },
+  "original_title": "What Is Life? The Physical Aspect of the Living Cell"
  },
  {
   "id": "chimica-la-natura-molecolare-della-materia-e-delle-sue-trasformazioni",
@@ -651,7 +627,6 @@
   "authors": [
    "Martin S. Silberberg"
   ],
-  "original_title": "CHIMICA 4/ED CON CONNE",
   "year": null,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/13128455-M.jpg",
@@ -659,7 +634,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL33428588W"
-  }
+  },
+  "original_title": "Chemistry: The Molecular Nature of Matter and Change"
  },
  {
   "id": "classical-electrodynamics",
@@ -672,7 +648,6 @@
   "authors": [
    "John David Jackson"
   ],
-  "original_title": "Classical electrodynamics",
   "year": 1962,
   "pages": 832,
   "cover": "https://covers.openlibrary.org/b/id/303196-M.jpg",
@@ -694,7 +669,6 @@
    "Charles P. Poole",
    "John Safko"
   ],
-  "original_title": "Classical Mechanics",
   "year": 1951,
   "pages": 660,
   "cover": "https://covers.openlibrary.org/b/id/135655-M.jpg",
@@ -716,7 +690,6 @@
   "authors": [
    "Giulio Cesare Giacobbe"
   ],
-  "original_title": "Come smettere di farsi le seghe mentali e godersi la vita",
   "year": 2012,
   "pages": 185,
   "cover": "https://www.ibs.it/images/9788862209977_0_0_536_0_75.jpg",
@@ -740,7 +713,6 @@
   "authors": [
    "Ian Stewart"
   ],
-  "original_title": "Concepts of modern mathematics",
   "pages": 339,
   "cover": "https://covers.openlibrary.org/b/id/311680-M.jpg",
   "rating": null,
@@ -763,7 +735,6 @@
   "authors": [
    "Richard D. Wolff"
   ],
-  "original_title": "Contending economic theories",
   "pages": 424,
   "cover": "https://covers.openlibrary.org/b/id/12473933-M.jpg",
   "rating": null,
@@ -787,7 +758,6 @@
   "authors": [
    "Sally Rooney"
   ],
-  "original_title": "Conversations With Friends",
   "pages": 315,
   "cover": "https://covers.openlibrary.org/b/id/13130141-M.jpg",
   "rating": 4.0,
@@ -808,14 +778,14 @@
   "authors": [
    "Tahar Ben Jelloun"
   ],
-  "original_title": "Corrotto",
   "pages": null,
   "cover": "https://www.ibs.it/images/9788845246838_0_0_536_0_75.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL33803266W"
-  }
+  },
+  "original_title": "L'Homme rompu"
  },
  {
   "id": "cose-di-cosa-nostra",
@@ -830,7 +800,6 @@
    "Giovanni Falcone",
    "Marcelle Padovani"
   ],
-  "original_title": "Cose di Cosa nostra",
   "year": 1991,
   "pages": 174,
   "cover": "https://covers.openlibrary.org/b/id/7099819-M.jpg",
@@ -864,14 +833,14 @@
   "authors": [
    "Immanuel Kant"
   ],
-  "original_title": "Critique of Pure Reason (The Cambridge Edition of the Works of Immanuel Kant)",
   "pages": 785,
   "cover": "https://covers.openlibrary.org/b/id/8462052-M.jpg",
   "rating": 4.0,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL17104789W"
-  }
+  },
+  "original_title": "Kritik der reinen Vernunft"
  },
  {
   "id": "determined",
@@ -887,7 +856,6 @@
   "authors": [
    "Robert M. Sapolsky"
   ],
-  "original_title": "Determined",
   "pages": 520,
   "cover": "https://covers.openlibrary.org/b/id/14049171-M.jpg",
   "rating": null,
@@ -908,6 +876,7 @@
   "authors": [
    "Zlata Filipović"
   ],
+  "original_title": "Zlatin dnevnik",
   "cover": "https://www.ibs.it/images/9788817116626_0_0_536_0_75.jpg"
  },
  {
@@ -926,14 +895,14 @@
   "authors": [
    "Agatha Christie"
   ],
-  "original_title": "And Then There Were None",
   "pages": 222,
   "cover": "https://covers.openlibrary.org/b/id/14589570-M.jpg",
   "rating": 4.2,
   "overview": "And Then There Were None is a mystery novel by the English writer Agatha Christie, described by her as the most difficult of her books to write. It was first published in the United Kingdom by the Collins Crime Club on 6 November 1939, as Ten Little Niggers, after the children's counting rhyme and minstrel song, which serves as a major element of the plot. A US edition was released in January 1940 with the title And Then There Were None, which is taken from the last five words of the song. All successive American reprints and adaptations use that title, except for the Pocket Books paperbacks published between 1964 and 1986, which appeared under the title Ten Little Indians. UK editions continued to use the original title until the current definitive title appeared with a reprint of the 1963 Fontana Paperback in 1985.\r\n\r\nIn 1990 Crime Writers' Association ranked And Then There Were None 19th in their The Top 100 Crime Novels of All Time list. In 1995 in a similar list Mystery Writers of America ranked the novel 10th. In September 2015, to mark her 125th birthday, And Then There Were None was named the \"World's Favourite Christie\" in a vote sponsored by the author's estate. In the \"Binge!\" article of Entertainment Weekly Issue #1343-44 (26 December 2014–3 January 2015), the writers picked And Then There Were None as an \"EW favorite\" on the list of the \"Nine Great Christie Novels\".",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL471565W"
-  }
+  },
+  "original_title": "And Then There Were None"
  },
  {
   "id": "differential-forms",
@@ -948,7 +917,6 @@
    "Victor Guillemin",
    "Peter Haine"
   ],
-  "original_title": "Differential Forms",
   "year": 2019,
   "pages": 240,
   "cover": "https://www.ibs.it/images/9789811213779_0_0_536_0_75.jpg",
@@ -972,7 +940,6 @@
   "authors": [
    "Robert Louis Stevenson"
   ],
-  "original_title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
   "year": 1875,
   "pages": 131,
   "cover": "https://covers.openlibrary.org/b/id/12373500-M.jpg",
@@ -994,7 +961,6 @@
   "authors": [
    "James Joyce"
   ],
-  "original_title": "Dubliners",
   "year": 1914,
   "pages": 240,
   "cover": "https://covers.openlibrary.org/b/id/8491432-M.jpg",
@@ -1019,7 +985,6 @@
   "authors": [
    "Mark Blaug"
   ],
-  "original_title": "Economic theory in retrospect",
   "pages": 718,
   "cover": "https://covers.openlibrary.org/b/id/347169-M.jpg",
   "rating": null,
@@ -1042,7 +1007,6 @@
   "authors": [
    "Ha-Joon Chang"
   ],
-  "original_title": "Economics : the user's guide",
   "pages": 365,
   "cover": "https://covers.openlibrary.org/b/id/8097878-M.jpg",
   "rating": null,
@@ -1066,7 +1030,6 @@
    "Franck Jovanovic",
    "Christophe Schinckus"
   ],
-  "original_title": "Econophysics and Financial Economics",
   "year": 2017,
   "pages": 248,
   "cover": "https://www.ibs.it/images/9780190205034_0_0_536_0_75.jpg",
@@ -1097,7 +1060,6 @@
   "authors": [
    "Gail Honeyman"
   ],
-  "original_title": "Eleanor Oliphant is Completely Fine",
   "year": 2017,
   "pages": 352,
   "cover": "https://covers.openlibrary.org/b/id/8415055-M.jpg",
@@ -1119,7 +1081,6 @@
   "authors": [
    "Edward M. Purcell"
   ],
-  "original_title": "Electricity and magnetism",
   "year": 1985,
   "pages": 669,
   "cover": "https://covers.openlibrary.org/b/id/9387506-M.jpg",
@@ -1144,7 +1105,6 @@
   "authors": [
    "Alessandro Barbero"
   ],
-  "original_title": "Federico il Grande",
   "pages": 226,
   "cover": "https://www.ibs.it/images/9788838922251_0_0_536_0_75.jpg",
   "rating": null,
@@ -1168,7 +1128,6 @@
   "authors": [
    "Richard P. Feynman"
   ],
-  "original_title": "Feynman lectures on gravitation",
   "pages": 276,
   "cover": "https://covers.openlibrary.org/b/id/608184-M.jpg",
   "rating": null,
@@ -1190,7 +1149,6 @@
    "Michael A. Gottlieb",
    "Ralph Leighton"
   ],
-  "original_title": "Feynman's tips on physics",
   "year": 2005,
   "pages": 119,
   "cover": "https://covers.openlibrary.org/b/id/8648785-M.jpg",
@@ -1209,7 +1167,6 @@
   "authors": [
    "Michael Aschbacher"
   ],
-  "original_title": "Finite group theory",
   "year": 1986,
   "pages": 281,
   "cover": "https://covers.openlibrary.org/b/id/340457-M.jpg",
@@ -1232,7 +1189,6 @@
   "authors": [
    "Perry Mehrling"
   ],
-  "original_title": "Fischer Black and the Revolutionary Idea of Finance",
   "year": 2008,
   "pages": 400,
   "cover": "https://www.ibs.it/images/9781118203569_0_0_536_0_75.jpg",
@@ -1254,14 +1210,14 @@
   "authors": [
    "Werner Heisenberg"
   ],
-  "original_title": "Fisica e filosofia",
   "pages": 204,
   "cover": "https://covers.openlibrary.org/b/id/12573979-M.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL27058225W"
-  }
+  },
+  "original_title": "Physics and Philosophy"
  },
  {
   "id": "fisica-e-oltre-incontri-con-i-protagonisti",
@@ -1273,6 +1229,7 @@
   "authors": [
    "Werner Heisenberg"
   ],
+  "original_title": "Der Teil und das Ganze",
   "cover": "https://www.ibs.it/images/9788833924168_0_0_536_0_75.jpg"
  },
  {
@@ -1288,6 +1245,7 @@
   "authors": [
    "Leon M. Lederman"
   ],
+  "original_title": "Quantum Physics for Poets",
   "cover": "https://www.ibs.it/images/9788833923314_0_0_536_0_75.jpg"
  },
  {
@@ -1300,7 +1258,6 @@
   "authors": [
    "Walter Rudin"
   ],
-  "original_title": "Functional Analysis",
   "year": 1991,
   "pages": 448,
   "cover": "https://www.ibs.it/images/9780070542365_0_0_536_0_75.jpg",
@@ -1327,14 +1284,14 @@
   "authors": [
    "John Steinbeck"
   ],
-  "original_title": "The Grapes of Wrath",
   "pages": 544,
   "cover": "https://covers.openlibrary.org/b/id/15125606-M.jpg",
   "rating": 4.0,
   "overview": "Steinbeck’s classic novel of the Great Depression is as vivid now as ever. The story focuses on a family of Oklahoma sharecroppers, farmers who work another man’s land for a share of the crops. Driven from their home by drought and poverty they take to the road in a battered old truck and make their way to California to look for work. When they arrive they find hundreds of others like them being forced to work for breadline wages. they begin working as fruit pickers, strike-breakers replacing the people who have been trying to establish a union but their consciences force them to leave.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL23205W"
-  }
+  },
+  "original_title": "The Grapes of Wrath"
  },
  {
   "id": "gomorra",
@@ -1351,7 +1308,6 @@
   "authors": [
    "Roberto Saviano"
   ],
-  "original_title": "Gomorra",
   "pages": 358,
   "cover": "https://covers.openlibrary.org/b/id/6285217-M.jpg",
   "rating": null,
@@ -1372,7 +1328,6 @@
   "authors": [
    "Vera Gheno"
   ],
-  "original_title": "Grammamanti",
   "year": 2024,
   "pages": 160,
   "cover": "https://covers.openlibrary.org/b/id/14643159-M.jpg",
@@ -1392,7 +1347,6 @@
   "authors": [
    "George Gamow"
   ],
-  "original_title": "Gravità. La forza che governa l'universo",
   "year": 2010,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/13780319-M.jpg",
@@ -1400,7 +1354,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL34952199W"
-  }
+  },
+  "original_title": "Gravity"
  },
  {
   "id": "guns-germs-and-steel",
@@ -1415,7 +1370,6 @@
   "authors": [
    "Jared Diamond"
   ],
-  "original_title": "Guns, Germs, and Steel",
   "year": 1997,
   "pages": 528,
   "cover": "https://covers.openlibrary.org/b/id/7884018-M.jpg",
@@ -1441,14 +1395,14 @@
   "authors": [
    "J.K. Rowling"
   ],
-  "original_title": "Harry Potter and the Philosopher's Stone",
   "pages": 302,
   "cover": "https://covers.openlibrary.org/b/id/12726690-M.jpg",
   "rating": 4.2,
   "overview": "Turning the envelope over, his hand trembling, Harry saw a purple wax seal bearing a coat of arms; a lion, an eagle, a badger and a snake surrounding a large letter 'H'.\r\n\r\nHARRY POTTER has never even heard of Hogwarts when the LETTERS start dropping on the doormat at number four, Privet Drive. Addressed in GREEN INK on yellowish parchment with a PURPLE SEAL, they are swiftly confiscated by his GRISLY aunt and uncle. Then, on Harry's eleventh birthday, a great beetle-eyed giant of a man called RUBEUS HAGRID bursts in with some ASTONISHING news: Harry Potter is a wizard, and he has a place at Hogwarts School of Witchcraft and Wizardry. An incredible adventure is about to begin!",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL82563W"
-  }
+  },
+  "original_title": "Harry Potter and the Philosopher's Stone"
  },
  {
   "id": "helgoland",
@@ -1463,7 +1417,6 @@
   "authors": [
    "Carlo Rovelli"
   ],
-  "original_title": "Helgoland",
   "year": 2020,
   "pages": 242,
   "cover": "https://covers.openlibrary.org/b/id/11140844-M.jpg",
@@ -1484,7 +1437,6 @@
   "authors": [
    "Telmo Pievani"
   ],
-  "original_title": "Homo sapiens e altre catastrofi",
   "year": 2002,
   "pages": 404,
   "cover": "https://www.ibs.it/images/9788883537936_0_0_536_0_75.jpg",
@@ -1523,7 +1475,6 @@
   "authors": [
    "Mike Berners-Lee"
   ],
-  "original_title": "How Bad Are Bananas?",
   "pages": 304,
   "cover": "https://covers.openlibrary.org/b/id/9124468-M.jpg",
   "rating": null,
@@ -1546,7 +1497,6 @@
   "authors": [
    "Walter Rodney"
   ],
-  "original_title": "Como Europa subdesarrollo a Africa",
   "pages": 312,
   "cover": "https://covers.openlibrary.org/b/id/679828-M.jpg",
   "rating": 3.6,
@@ -1567,7 +1517,6 @@
   "authors": [
    "Jason Stanley"
   ],
-  "original_title": "How Fascism Works",
   "year": 2018,
   "pages": 224,
   "cover": "https://covers.openlibrary.org/b/id/8259064-M.jpg",
@@ -1591,7 +1540,6 @@
   "authors": [
    "Malala Yousafzai"
   ],
-  "original_title": "I am Malala",
   "year": 2012,
   "pages": 332,
   "cover": "https://covers.openlibrary.org/b/id/9358664-M.jpg",
@@ -1616,7 +1564,6 @@
   "authors": [
    "Luigi Natoli"
   ],
-  "original_title": "I beati Paoli",
   "pages": 793,
   "cover": "https://www.ibs.it/images/9788878042353_0_0_536_0_75.jpg",
   "rating": null,
@@ -1637,7 +1584,6 @@
   "authors": [
    "Alessandro Manzoni"
   ],
-  "original_title": "I promessi sposi",
   "year": 1800,
   "pages": 624,
   "cover": "https://covers.openlibrary.org/b/id/1007875-M.jpg",
@@ -1682,7 +1628,6 @@
   "authors": [
    "J. D. Salinger"
   ],
-  "original_title": "The Catcher in the Rye",
   "year": 1951,
   "pages": 240,
   "cover": "https://covers.openlibrary.org/b/id/11973039-M.jpg",
@@ -1690,7 +1635,8 @@
   "overview": "Story of Holden Caufield with his idiosyncrasies, penetrating insight, confusion, sensitivity and negativism. Holden, knowing he is to be expelled from school, decides to leave early. He spends three days in New York City and tells the story of what he did and suffered there.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL3335245W"
-  }
+  },
+  "original_title": "The Catcher in the Rye"
  },
  {
   "id": "il-gorilla-ce-l-ha-piccolo",
@@ -1716,6 +1662,7 @@
   "authors": [
    "Joël Dicker"
   ],
+  "original_title": "Le Livre des Baltimore",
   "cover": "https://www.ibs.it/images/9788893440530_0_0_536_0_75.jpg"
  },
  {
@@ -1730,7 +1677,6 @@
   "authors": [
    "Leonardo Sciascia"
   ],
-  "original_title": "Il Mare Colore del Vino",
   "pages": null,
   "cover": "https://www.ibs.it/images/9788845911910_0_0_536_0_75.jpg",
   "rating": null,
@@ -1749,6 +1695,7 @@
   "authors": [
    "Kenneth W. Ford"
   ],
+  "original_title": "The Quantum World: Quantum Physics for Everyone",
   "cover": "https://www.ibs.it/images/9788833925219_0_0_536_0_75.jpg"
  },
  {
@@ -1764,6 +1711,7 @@
   "authors": [
    "Richard P. Feynman"
   ],
+  "original_title": "The Meaning of It All",
   "cover": "https://www.ibs.it/images/9788845914638_0_0_536_0_75.jpg"
  },
  {
@@ -1777,7 +1725,6 @@
   "authors": [
    "Sally Rooney"
   ],
-  "original_title": "Intermezzo",
   "year": 2024,
   "pages": 459,
   "cover": "https://covers.openlibrary.org/b/id/15248784-M.jpg",
@@ -1798,7 +1745,6 @@
    "David J. Griffiths",
    "Darrell F. Schroeter"
   ],
-  "original_title": "Introduction to Quantum Mechanics, 3rd Edition",
   "year": 2019,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/13246626-M.jpg",
@@ -1820,6 +1766,7 @@
   "authors": [
    "John R. Taylor"
   ],
+  "original_title": "An Introduction to Error Analysis",
   "cover": "https://www.ibs.it/images/9788808176561_0_0_536_0_75.jpg"
  },
  {
@@ -1835,7 +1782,6 @@
   "authors": [
    "Jules Verne"
   ],
-  "original_title": "Voyage au Centre de la Terre",
   "year": 1867,
   "pages": 244,
   "cover": "https://covers.openlibrary.org/b/id/9267010-M.jpg",
@@ -1843,7 +1789,8 @@
   "overview": "Three explorers descend to the center of the earth, where they encounter tumultuous storms, wild prehistoric animals, and fierce cavemen.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL1099513W"
-  }
+  },
+  "original_title": "Voyage au centre de la Terre"
  },
  {
   "id": "l-arte-di-amare",
@@ -1857,6 +1804,7 @@
   "authors": [
    "Erich Fromm"
   ],
+  "original_title": "The Art of Loving",
   "cover": "https://www.ibs.it/images/9788804409977_0_0_536_0_75.jpg"
  },
  {
@@ -1869,7 +1817,6 @@
    "Albert Einstein",
    "Leopold Infeld"
   ],
-  "original_title": "L'evoluzione della fisica",
   "year": 2011,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/10706290-M.jpg",
@@ -1877,7 +1824,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL24232266W"
-  }
+  },
+  "original_title": "The Evolution of Physics"
  },
  {
   "id": "l-immagine-del-mondo",
@@ -1900,7 +1848,6 @@
   "authors": [
    "Sigmund Freud"
   ],
-  "original_title": "L'interpretazione dei sogni",
   "year": 2014,
   "pages": 477,
   "cover": "https://covers.openlibrary.org/b/id/12853643-M.jpg",
@@ -1908,7 +1855,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL28602613W"
-  }
+  },
+  "original_title": "Die Traumdeutung"
  },
  {
   "id": "l-onda-la-storia-non-e-un-gioco",
@@ -1928,14 +1876,14 @@
   "authors": [
    "Morton Rhue"
   ],
-  "original_title": "The Wave",
   "pages": 144,
   "cover": "https://covers.openlibrary.org/b/id/12780345-M.jpg",
   "rating": 4.3,
   "overview": "A dramatization of an actual classroom experiment in establishing a fascist society.  In this account, Laurie tries to persuade Mr. Ross to call off the experiment.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL999053W"
-  }
+  },
+  "original_title": "The Wave"
  },
  {
   "id": "l-uomo-che-scambio-sua-moglie-per-un-cappello",
@@ -1949,7 +1897,6 @@
   "authors": [
    "Oliver Sacks"
   ],
-  "original_title": "The Man Who Mistook His Wife for a Hat",
   "year": 1980,
   "pages": 308,
   "cover": "https://covers.openlibrary.org/b/id/14359795-M.jpg",
@@ -1957,7 +1904,8 @@
   "overview": "In his most extraordinary book, “one of the great clinical writers of the twentieth century” *(The New York Times)* recounts the case histories of patients lost in the bizarre, apparently inescapable world of neurological disorders. \r\n\r\nOliver Sacks’s *The Man Who Mistook His Wife for a Hat* tells the stories of individuals afflicted with fantastic perceptual and intellectual aberrations: patients who have lost their memories and with them the greater part of their pasts; who are no longer able to recognize people and common objects; who are stricken with violent tics and grimaces or who shout involuntary obscenities; whose limbs have become alien; who have been dismissed as retarded yet are gifted with uncanny artistic or mathematical talents. \r\n\r\nIf inconceivably strange, these brilliant tales remain, in Dr. Sacks’s splendid and sympathetic telling, deeply human. They are studies of life struggling against incredible adversity, and they enable us to enter the world of the neurologically impaired, to imagine with our hearts what it must be to live and feel as they do. A great healer, Sacks never loses sight of medicine’s ultimate responsibility: “the suffering, afflicted, fighting human subject.”",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL1811898W"
-  }
+  },
+  "original_title": "The Man Who Mistook His Wife for a Hat"
  },
  {
   "id": "l-uomo-la-bestia-e-la-virtu",
@@ -1968,7 +1916,6 @@
   "authors": [
    "Luigi Pirandello"
   ],
-  "original_title": "L' uomo, la bestia e la virtù",
   "year": 1922,
   "pages": 151,
   "cover": "https://www.ibs.it/images/9791221380460_0_0_536_0_75.jpg",
@@ -1988,7 +1935,6 @@
   "authors": [
    "William Faulkner"
   ],
-  "original_title": "L'urlo e il Furore",
   "year": 2002,
   "pages": null,
   "cover": "https://www.ibs.it/images/9788806222451_0_0_536_0_75.jpg",
@@ -1996,7 +1942,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL31196389W"
-  }
+  },
+  "original_title": "The Sound and the Fury"
  },
  {
   "id": "la-bellezza-della-matematica",
@@ -2005,6 +1952,7 @@
   "isbn": "8833927016",
   "genres": [],
   "authors": [],
+  "original_title": "Serge Lang fait des maths en public",
   "cover": "https://www.ibs.it/images/9788833927015_0_0_536_0_75.jpg"
  },
  {
@@ -2017,6 +1965,7 @@
   "authors": [
    "Jim Al-Khalili"
   ],
+  "original_title": "Quantum: A Guide for the Perplexed",
   "cover": "https://www.ibs.it/images/9788833925158_0_0_536_0_75.jpg"
  },
  {
@@ -2029,7 +1978,6 @@
   "authors": [
    "Jim Al-Khalili"
   ],
-  "original_title": "La fisica del diavolo. Maxwell, Schrodinger, Einstein e i paraossi",
   "year": 2012,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/13122016-M.jpg",
@@ -2037,7 +1985,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL33227748W"
-  }
+  },
+  "original_title": "Paradox: The Nine Greatest Enigmas in Science"
  },
  {
   "id": "la-forza-del-destino",
@@ -2048,6 +1997,7 @@
   "authors": [
    "Christopher Duggan"
   ],
+  "original_title": "The Force of Destiny",
   "cover": "https://www.ibs.it/images/9788858149164_0_0_536_0_75.jpg"
  },
  {
@@ -2078,7 +2028,6 @@
   "authors": [
    "Silvana La Spina"
   ],
-  "original_title": "La mafia spiegata ai miei figli",
   "year": 2006,
   "pages": 102,
   "cover": "https://www.ibs.it/images/9788845256875_0_0_536_0_75.jpg",
@@ -2098,7 +2047,6 @@
   "authors": [
    "Roberto Saviano"
   ],
-  "original_title": "La paranza dei bambini (Italian Edition)",
   "year": null,
   "pages": null,
   "cover": "https://www.ibs.it/images/9788807890383_0_0_536_0_75.jpg",
@@ -2118,7 +2066,6 @@
   "authors": [
    "Pam Jenoff"
   ],
-  "original_title": "La ragazza della neve",
   "year": null,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/13126979-M.jpg",
@@ -2126,7 +2073,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL33401218W"
-  }
+  },
+  "original_title": "The Orphan's Tale"
  },
  {
   "id": "la-ragazza-nella-nebbia",
@@ -2144,7 +2092,6 @@
   "authors": [
    "Donato Carrisi"
   ],
-  "original_title": "La ragazza nella nebbia",
   "pages": 350,
   "cover": "https://covers.openlibrary.org/b/id/10543237-M.jpg",
   "rating": null,
@@ -2166,6 +2113,7 @@
   "authors": [
    "Joël Dicker"
   ],
+  "original_title": "La Disparition de Stephanie Mailer",
   "cover": "https://www.ibs.it/images/9788893445115_0_0_536_0_75.jpg"
  },
  {
@@ -2180,14 +2128,14 @@
   "authors": [
    "Brian Selznick"
   ],
-  "original_title": "La straordinaria invenzione di Hugo Cabret",
   "pages": null,
   "cover": "https://www.ibs.it/images/9788804568674_0_0_536_0_75.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL30000973W"
-  }
+  },
+  "original_title": "The Invention of Hugo Cabret"
  },
  {
   "id": "la-verita-sul-caso-harry-quebert",
@@ -2205,14 +2153,14 @@
   "authors": [
    "Joël Dicker"
   ],
-  "original_title": "La vérité sur l'affaire Harry Quebert",
   "pages": 672,
   "cover": "https://covers.openlibrary.org/b/id/10505656-M.jpg",
   "rating": 4.0,
   "overview": "À New York, au printemps 2008, alors que l’Amérique bruisse des prémices de l’élection présidentielle, Marcus Goldman, jeune écrivain à succès, est dans la tourmente : il est incapable d’écrire le nouveau roman qu’il doit remettre à son éditeur d’ici quelques mois.\r\n\r\nLe délai est près d’expirer quand soudain tout bascule pour lui : son ami et ancien professeur d’université, Harry Quebert, l’un des écrivains les plus respectés du pays, est rattrapé par son passé et se retrouve accusé d’avoir assassiné, en 1975, Nola Kellergan, une jeune fille de 15 ans, avec qui il aurait eu une liaison.\r\n\r\nConvaincu de l’innocence de Harry, Marcus abandonne tout pour se rendre dans le New Hampshire et mener son enquête. Il est rapidement dépassé par les événements : l’enquête s’enfonce et il fait l’objet de menaces. Pour innocenter Harry et sauver sa carrière d’écrivain, il doit absolument répondre à trois questions : Qui a tué Nola Kellergan ? Que s’est-il passé dans le New Hampshire à l’été 1975 ? Et comment écrit-on un roman à succès ?\r\n\r\n\r\nSous ses airs de thriller à l’américaine, *La Vérité sur l’Affaire Harry Quebert* est une réflexion sur l’Amérique, sur les travers de la société moderne, sur la littérature, sur la justice et sur les médias.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL16805041W"
-  }
+  },
+  "original_title": "La Vérité sur l'affaire Harry Quebert"
  },
  {
   "id": "lettere-a-un-giovane-poeta-lettere-a-una-giovane-signora-su-dio",
@@ -2225,6 +2173,7 @@
   "authors": [
    "Rainer Maria Rilke"
   ],
+  "original_title": "Briefe an einen jungen Dichter / Briefe an eine junge Frau / Über Gott",
   "cover": "https://www.ibs.it/images/9788845904417_0_0_536_0_75.jpg"
  },
  {
@@ -2244,14 +2193,14 @@
   "authors": [
    "Mark Haddon"
   ],
-  "original_title": "The Curious Incident of the Dog in the Night-Time",
   "pages": 251,
   "cover": "https://covers.openlibrary.org/b/id/12699806-M.jpg",
   "rating": 3.9,
   "overview": "This is Christopher's murder mystery story. There are no lies in this story because Christopher can't tell lies. Christopher does not like strangers or the colours yellow or brown or being touched. On the other hand, he knows all the countries in the world and their capital cities and every prime number up to 7507. When Christohper decides to find out who killed the neighbour's dog, his mystery story becomes more complicated than he could ever have predicted.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL2965102W"
-  }
+  },
+  "original_title": "The Curious Incident of the Dog in the Night-Time"
  },
  {
   "id": "lord-of-the-flies",
@@ -2270,7 +2219,6 @@
   "authors": [
    "William Golding"
   ],
-  "original_title": "Lord of the Flies",
   "pages": 243,
   "cover": "https://covers.openlibrary.org/b/id/100543-M.jpg",
   "rating": 3.7,
@@ -2292,7 +2240,6 @@
   "authors": [
    "Marcos López de Prado"
   ],
-  "original_title": "Machine Learning for Asset Managers",
   "year": 2020,
   "pages": 152,
   "cover": "https://www.ibs.it/images/9781108792899_0_0_536_0_75.jpg",
@@ -2317,7 +2264,6 @@
   "authors": [
    "Esther Perel"
   ],
-  "original_title": "Mating in Captivity",
   "pages": 272,
   "cover": "https://covers.openlibrary.org/b/id/14558793-M.jpg",
   "rating": 3.9,
@@ -2338,14 +2284,14 @@
   "authors": [
    "Marcus Aurelius"
   ],
-  "original_title": "Meditations",
   "pages": null,
   "cover": "https://www.ibs.it/images/9781324096399_0_0_536_0_75.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL30687578W"
-  }
+  },
+  "original_title": "Τὰ εἰς ἑαυτόν"
  },
  {
   "id": "metodi-geometrici-della-teoria-delle-equazioni-differenziali-ordinarie",
@@ -2357,6 +2303,7 @@
   "authors": [
    "Vladimir I. Arnold"
   ],
+  "original_title": "Дополнительные главы теории обыкновенных дифференциальных уравнений",
   "cover": "https://www.ibs.it/images/9788864732121_0_0_536_0_75.jpg"
  },
  {
@@ -2373,7 +2320,6 @@
   "authors": [
    "Herman Melville"
   ],
-  "original_title": "Moby Dick",
   "year": 1851,
   "pages": 450,
   "cover": "https://covers.openlibrary.org/b/id/15220349-M.jpg",
@@ -2409,7 +2355,6 @@
   "authors": [
    "Alessandro Baricco"
   ],
-  "original_title": "Novecento",
   "pages": 81,
   "cover": "https://covers.openlibrary.org/b/id/10501919-M.jpg",
   "rating": 4.2,
@@ -2434,7 +2379,6 @@
   "authors": [
    "John Steinbeck"
   ],
-  "original_title": "Of Mice and Men",
   "pages": 119,
   "cover": "https://covers.openlibrary.org/b/id/10654711-M.jpg",
   "rating": 4.0,
@@ -2457,7 +2401,6 @@
   "authors": [
    "Dave Grossman"
   ],
-  "original_title": "On Killing",
   "pages": 377,
   "cover": "https://covers.openlibrary.org/b/id/188915-M.jpg",
   "rating": null,
@@ -2479,7 +2422,6 @@
   "authors": [
    "Simone Weil"
   ],
-  "original_title": "On the Abolition of All Political Parties",
   "year": 2014,
   "pages": 104,
   "cover": "https://www.ibs.it/images/9781590177815_0_0_536_0_75.jpg",
@@ -2487,7 +2429,8 @@
   "overview": "Simone Wei--philosopher, activist, mysti--is one of the most uncompromising of modern spiritual masters. In \"On the Abolition of All Political Parties\" she challenges the foundation of the modern liberal political order, making an argument that has particular resonance today, when the apathy and anger of the people and the self-serving partisanship of the political class present a threat to democracies all over the world. Dissecting the dynamic of power and propaganda caused by party spirit, the increasing disregard for truth in favor of opinion, and the consequent corruption of education, journalism, and art, Weil forcefully makes the case that a true politics can only begin where party spirit ends. --Publisher",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL21076008W"
-  }
+  },
+  "original_title": "Note sur la suppression générale des partis politiques"
  },
  {
   "id": "options-futures-and-other-derivatives",
@@ -2500,7 +2443,6 @@
   "authors": [
    "John C. Hull"
   ],
-  "original_title": "Options, Futures and Other Derivatives",
   "year": 2005,
   "pages": null,
   "cover": "https://www.ibs.it/images/9781292410654_0_0_536_0_75.jpg",
@@ -2519,7 +2461,6 @@
   "authors": [
    "Robert T. Kiyosaki"
   ],
-  "original_title": "Padre ricco padre povero",
   "year": 2004,
   "pages": null,
   "cover": "https://covers.openlibrary.org/b/id/7262137-M.jpg",
@@ -2527,7 +2468,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL16807070W"
-  }
+  },
+  "original_title": "Rich Dad Poor Dad"
  },
  {
   "id": "perfectly-reasonable-deviations",
@@ -2545,7 +2487,6 @@
   "authors": [
    "Richard P. Feynman"
   ],
-  "original_title": "Perfectly reasonable deviations from the beaten track",
   "pages": 486,
   "cover": "https://covers.openlibrary.org/b/id/465376-M.jpg",
   "rating": null,
@@ -2566,7 +2507,6 @@
   "authors": [
    "Aristotle"
   ],
-  "original_title": "Politics",
   "year": 2014,
   "pages": 229,
   "cover": "https://www.ibs.it/images/9780140444216_0_0_536_0_75.jpg",
@@ -2574,7 +2514,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL41438445W"
-  }
+  },
+  "original_title": "Πολιτικά"
  },
  {
   "id": "polysecure",
@@ -2590,7 +2531,6 @@
   "authors": [
    "Jessica Fern"
   ],
-  "original_title": "Polysecure",
   "pages": 288,
   "cover": "https://covers.openlibrary.org/b/id/12767298-M.jpg",
   "rating": null,
@@ -2608,7 +2548,6 @@
   "authors": [
    "Isaac Newton"
   ],
-  "original_title": "Principia",
   "year": 2016,
   "pages": 346,
   "cover": "https://www.ibs.it/images/9781982041533_0_0_536_0_75.jpg",
@@ -2616,7 +2555,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL37858946W"
-  }
+  },
+  "original_title": "Philosophiæ Naturalis Principia Mathematica"
  },
  {
   "id": "principles-of-mathematical-analysis",
@@ -2630,7 +2570,6 @@
   "authors": [
    "Walter Rudin"
   ],
-  "original_title": "Principles of Mathematical Analysis",
   "year": 2013,
   "pages": 342,
   "cover": "https://www.ibs.it/images/9780070856134_0_0_536_0_75.jpg",
@@ -2655,7 +2594,6 @@
   "authors": [
    "David Williams"
   ],
-  "original_title": "Probability with martingales",
   "pages": 262,
   "cover": "https://covers.openlibrary.org/b/id/337214-M.jpg",
   "rating": null,
@@ -2679,7 +2617,6 @@
   "authors": [
    "Richard P. Feynman"
   ],
-  "original_title": "QED",
   "pages": 171,
   "cover": "https://covers.openlibrary.org/b/id/10613334-M.jpg",
   "rating": 4.3,
@@ -2699,7 +2636,6 @@
   "authors": [
    "David Tong"
   ],
-  "original_title": "Quantum Field Theory",
   "year": 2014,
   "pages": 156,
   "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1628352036i/58719914.jpg",
@@ -2724,7 +2660,6 @@
   "authors": [
    "Xiao-Gang Wen"
   ],
-  "original_title": "Quantum field theory of many-body systems",
   "pages": 509,
   "cover": "https://covers.openlibrary.org/b/id/1138116-M.jpg",
   "rating": null,
@@ -2743,6 +2678,7 @@
   "authors": [
    "Keith Code"
   ],
+  "original_title": "A Twist of the Wrist II",
   "cover": "https://www.ibs.it/images/9788879115919_0_0_536_0_75.jpg"
  },
  {
@@ -2757,7 +2693,6 @@
   "authors": [
    "Walter Rudin"
   ],
-  "original_title": "Real and complex analysis",
   "year": 1966,
   "pages": 416,
   "cover": "https://covers.openlibrary.org/b/id/14403548-M.jpg",
@@ -2782,14 +2717,14 @@
   "authors": [
    "Albert Einstein"
   ],
-  "original_title": "Über die spezielle und die allgemeine Relativitätstheorie",
   "pages": 165,
   "cover": "https://covers.openlibrary.org/b/id/10541522-M.jpg",
   "rating": 4.2,
   "overview": "Einstein's own explanation of his theory for those who do not have a mathematical background and are unfamiliar with physics.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL1214190W"
-  }
+  },
+  "original_title": "Über die spezielle und die allgemeine Relativitätstheorie"
  },
  {
   "id": "robin-hood",
@@ -2800,7 +2735,6 @@
   "authors": [
    "Henry Gilbert"
   ],
-  "original_title": "Robin Hood",
   "year": 2018,
   "pages": null,
   "cover": "https://www.ibs.it/images/9781840227581_0_0_536_0_75.jpg",
@@ -2822,7 +2756,6 @@
   "authors": [
    "Daniel Defoe"
   ],
-  "original_title": "Robinson Crusoe",
   "year": 1686,
   "pages": 274,
   "cover": "https://covers.openlibrary.org/b/id/9906042-M.jpg",
@@ -2846,7 +2779,6 @@
   "authors": [
    "Jonice Webb"
   ],
-  "original_title": "Running on empty",
   "pages": 228,
   "cover": "https://covers.openlibrary.org/b/id/15273303-M.jpg",
   "rating": null,
@@ -2871,14 +2803,14 @@
   "authors": [
    "Yuval Noah Harari"
   ],
-  "original_title": "Sapiens",
   "pages": 456,
   "cover": "https://covers.openlibrary.org/b/id/8634250-M.jpg",
   "rating": 4.2,
   "overview": "From a renowned historian comes a groundbreaking narrative of humanity’s creation and evolution—a #1 international bestseller—that explores the ways in which biology and history have defined us and enhanced our understanding of what it means to be “human.”\r\n\r\nOne hundred thousand years ago, at least six different species of humans inhabited Earth. Yet today there is only one—homo sapiens. What happened to the others? And what may happen to us?\r\n\r\nMost books about the history of humanity pursue either a historical or a biological approach, but Dr. Yuval Noah Harari breaks the mold with this highly original book that begins about 70,000 years ago with the appearance of modern cognition. From examining the role evolving humans have played in the global ecosystem to charting the rise of empires, Sapiens integrates history and science to reconsider accepted narratives, connect past developments with contemporary concerns, and examine specific events within the context of larger ideas.\r\n\r\nDr. Harari also compels us to look ahead, because over the last few decades humans have begun to bend laws of natural selection that have governed life for the past four billion years. We are acquiring the ability to design not only the world around us, but also ourselves. Where is this leading us, and what do we want to become?\r\n\r\nFeaturing 27 photographs, 6 maps, and 25 illustrations/diagrams, this provocative and insightful work is sure to spark debate and is essential reading for aficionados o",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL17075811W"
-  }
+  },
+  "original_title": "קיצור תולדות האנושות"
  },
  {
   "id": "sapiens-a-graphic-history",
@@ -2906,7 +2838,6 @@
   "authors": [
    "Geoffrey West"
   ],
-  "original_title": "Scale",
   "year": 2015,
   "pages": 479,
   "cover": "https://covers.openlibrary.org/b/id/8118023-M.jpg",
@@ -2928,6 +2859,7 @@
   "authors": [
    "Richard P. Feynman"
   ],
+  "original_title": "Six Easy Pieces",
   "cover": "https://www.ibs.it/images/9788845915512_0_0_536_0_75.jpg"
  },
  {
@@ -2945,14 +2877,14 @@
   "authors": [
    "Richard P. Feynman"
   ],
-  "original_title": "Six not-so-easy pieces",
   "pages": 153,
   "cover": "https://covers.openlibrary.org/b/id/10613363-M.jpg",
   "rating": 3.6,
   "overview": "These are six lectures taken from the 3 volume Feynmann Lectures on Physics:\r\n\r\nVectors (Vol I chapter 11)\r\nSymmetry in Physical Laws (Vol I chapter 52)\r\nThe Special Theory of Relativity (Vol I chapter 15)\r\nRelativistic Energy and Momentum (Vol I chapter 16)\r\nSpace-Time (Vol I chapter 17)\r\nCurved Space (Vol II chapter 42)",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL514625W"
-  }
+  },
+  "original_title": "Six Not-So-Easy Pieces"
  },
  {
   "id": "sette-brevi-lezioni-di-fisica",
@@ -2971,7 +2903,6 @@
   "authors": [
    "Carlo Rovelli"
   ],
-  "original_title": "Siete breves lecciones de física",
   "pages": 92,
   "cover": "https://covers.openlibrary.org/b/id/10542235-M.jpg",
   "rating": 3.7,
@@ -2991,14 +2922,14 @@
   "authors": [
    "Hermann Hesse"
   ],
-  "original_title": "Siddartha",
   "pages": 137,
   "cover": "https://covers.openlibrary.org/b/id/12043932-M.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL25736603W"
-  }
+  },
+  "original_title": "Siddhartha"
  },
  {
   "id": "social-physics",
@@ -3011,7 +2942,6 @@
   "authors": [
    "Alex Pentland"
   ],
-  "original_title": "Social physics",
   "year": 2014,
   "pages": 300,
   "cover": "https://covers.openlibrary.org/b/id/10679793-M.jpg",
@@ -3032,7 +2962,6 @@
   "authors": [
    "Sean Carroll"
   ],
-  "original_title": "Spacetime and geometry",
   "year": 2003,
   "pages": 515,
   "cover": "https://covers.openlibrary.org/b/id/14009779-M.jpg",
@@ -3068,7 +2997,6 @@
   "authors": [
    "Richard McElreath"
   ],
-  "original_title": "Statistical Rethinking",
   "pages": 487,
   "cover": "https://covers.openlibrary.org/b/id/15127874-M.jpg",
   "rating": null,
@@ -3088,7 +3016,6 @@
   "authors": [
    "Abbie Hoffman"
   ],
-  "original_title": "Steal This Book",
   "year": 1971,
   "pages": 318,
   "cover": "https://covers.openlibrary.org/b/id/13758187-M.jpg",
@@ -3127,7 +3054,6 @@
   "authors": [
    "Richard P. Feynman"
   ],
-  "original_title": "\"Surely You're Joking, Mr. Feynman\"",
   "pages": 352,
   "cover": "https://covers.openlibrary.org/b/id/8826086-M.jpg",
   "rating": 4.2,
@@ -3150,7 +3076,6 @@
   "authors": [
    "Robert Greene"
   ],
-  "original_title": "The 48 Laws of Power",
   "year": 1998,
   "pages": 452,
   "cover": "https://covers.openlibrary.org/b/id/6424160-M.jpg",
@@ -3172,7 +3097,6 @@
    "Alexander Denev",
    "Saeed Amen"
   ],
-  "original_title": "Book of Alternative Data",
   "year": 2020,
   "pages": 416,
   "cover": "https://www.ibs.it/images/9781119601791_0_0_536_0_75.jpg",
@@ -3191,7 +3115,6 @@
   "authors": [
    "Alexandre Dumas"
   ],
-  "original_title": "The Count of Monte Cristo",
   "year": 1920,
   "pages": 1156,
   "cover": "https://covers.openlibrary.org/b/id/8851690-M.jpg",
@@ -3199,7 +3122,8 @@
   "overview": "The Count of Monte Cristo is a timeless tale of adventure, revenge, and redemption.\r\n\r\nPublished in 1844, it follows Edmond Dantès, a young sailor falsely imprisoned for treason. After escaping from prison and discovering a hidden fortune, Dantès reinvents himself as the mysterious Count of Monte Cristo, seeking vengeance against those who wronged him.\r\n\r\nFilled with intrigue, complex characters, and thrilling plot twists, this classic novel explores themes of justice, betrayal, and the transformative power of hope.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL20201553W"
-  }
+  },
+  "original_title": "Le Comte de Monte-Cristo"
  },
  {
   "id": "the-courage-to-be-disliked",
@@ -3212,6 +3136,7 @@
   "authors": [
    "Ichiro Kishimi"
   ],
+  "original_title": "嫌われる勇気",
   "cover": "https://www.ibs.it/images/9781501197277_0_0_536_0_75.jpg"
  },
  {
@@ -3228,7 +3153,6 @@
   "authors": [
    "Brian Greene"
   ],
-  "original_title": "The Elegant Universe",
   "pages": 456,
   "cover": "https://covers.openlibrary.org/b/id/6597185-M.jpg",
   "rating": 4.1,
@@ -3248,7 +3172,6 @@
   "authors": [
    "James Rachels"
   ],
-  "original_title": "The elements of moral philosophy",
   "year": 1986,
   "pages": 213,
   "cover": "https://covers.openlibrary.org/b/id/3996717-M.jpg",
@@ -3284,7 +3207,6 @@
   "authors": [
    "Dossie Easton"
   ],
-  "original_title": "The Ethical Slut",
   "pages": 296,
   "cover": "https://covers.openlibrary.org/b/id/938291-M.jpg",
   "rating": 4.4,
@@ -3307,7 +3229,6 @@
    "Robert B. Leighton",
    "Matthew Sands"
   ],
-  "original_title": "The Feynman lectures on physics : Mainly mechanics, radiation, and heat",
   "year": 2011,
   "pages": 560,
   "cover": "https://covers.openlibrary.org/b/id/8052229-M.jpg",
@@ -3331,7 +3252,6 @@
    "Robert B. Leighton",
    "Matthew Sands"
   ],
-  "original_title": "Mainly Electromagnetism and Matter Feynman Lectures on Physics Paperback",
   "year": 2011,
   "pages": 592,
   "cover": "https://covers.openlibrary.org/b/id/7829785-M.jpg",
@@ -3355,7 +3275,6 @@
    "Robert B. Leighton",
    "Matthew Sands"
   ],
-  "original_title": "Feynman Lectures on Physics, Vol. III : The New Millennium Edition",
   "year": 2011,
   "pages": 400,
   "cover": "https://covers.openlibrary.org/b/id/13662352-M.jpg",
@@ -3379,7 +3298,6 @@
   "authors": [
    "F. Scott Fitzgerald"
   ],
-  "original_title": "The Great Gatsby",
   "year": 1920,
   "pages": 187,
   "cover": "https://covers.openlibrary.org/b/id/8217633-M.jpg",
@@ -3403,7 +3321,6 @@
   "authors": [
    "Arthur Conan Doyle"
   ],
-  "original_title": "The Hound of the Baskervilles",
   "year": 1900,
   "pages": 208,
   "cover": "https://covers.openlibrary.org/b/id/8063264-M.jpg",
@@ -3426,7 +3343,6 @@
   "authors": [
    "Antoine de Saint-Exupéry"
   ],
-  "original_title": "Le petit prince",
   "year": 1943,
   "pages": 96,
   "cover": "https://covers.openlibrary.org/b/id/8571078-M.jpg",
@@ -3434,7 +3350,8 @@
   "overview": "*Le Petit Prince* est une œuvre de langue française, la plus connue d'Antoine de Saint-Exupéry. Publié en 1943 à New York simultanément à sa traduction anglaise, c'est une œuvre poétique et philosophique sous l'apparence d'un conte pour enfants.\r\n\r\nTraduit en quatre cent cinquante-sept langues et dialectes, *Le Petit Prince* est le deuxième ouvrage le plus traduit au monde après la Bible.\r\n\r\nLe langage, simple et dépouillé, parce qu'il est destiné à être compris par des enfants, est en réalité pour le narrateur le véhicule privilégié d'une conception symbolique de la vie. Chaque chapitre relate une rencontre du petit prince qui laisse celui-ci perplexe, par rapport aux comportements absurdes des « grandes personnes ». Ces différentes rencontres peuvent être lues comme une allégorie.\r\n\r\nLes aquarelles font partie du texte et participent à cette pureté du langage : dépouillement et profondeur sont les qualités maîtresses de l'œuvre.\r\n\r\nOn peut y lire une invitation de l'auteur à retrouver l'enfant en soi, car « toutes les grandes personnes ont d'abord été des enfants. (Mais peu d'entre elles s'en souviennent.) ». L'ouvrage est dédié à Léon Werth, mais « quand il était petit garçon ».\r\n\r\n(Wikipedia)",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL10263W"
-  }
+  },
+  "original_title": "Le Petit Prince"
  },
  {
   "id": "the-lonely-city",
@@ -3448,7 +3365,6 @@
   "authors": [
    "Olivia Laing"
   ],
-  "original_title": "The lonely city",
   "year": 2016,
   "pages": 326,
   "cover": "https://covers.openlibrary.org/b/id/12672997-M.jpg",
@@ -3471,7 +3387,6 @@
   "authors": [
    "Richard Rhodes"
   ],
-  "original_title": "The making of the atomic bomb",
   "year": 1986,
   "pages": 886,
   "cover": "https://covers.openlibrary.org/b/id/6919988-M.jpg",
@@ -3494,7 +3409,6 @@
   "authors": [
    "Albert Camus"
   ],
-  "original_title": "The Myth of Sisyphus and Other Essays",
   "year": 1955,
   "pages": 191,
   "cover": "https://covers.openlibrary.org/b/id/12726570-M.jpg",
@@ -3502,7 +3416,8 @@
   "overview": "One of the most influential works of this century, this is a crucial exposition of existentialist thought. Influenced by works such as Don Juan and the novels of Kafka, these essays begin with a meditation on suicide: the question of living or not living in an absurd universe devoid of order or meaning. With lyric eloquence, Camus posits a way out of despair, reaffirming the value of personal existence, and the possibility of life lived with dignity and authenticity.--From publisher description.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL1230690W"
-  }
+  },
+  "original_title": "Le Mythe de Sisyphe"
  },
  {
   "id": "the-new-lombard-street",
@@ -3516,7 +3431,6 @@
   "authors": [
    "Perry Mehrling"
   ],
-  "original_title": "The new Lombard Street",
   "year": 2010,
   "pages": 174,
   "cover": "https://covers.openlibrary.org/b/id/9907510-M.jpg",
@@ -3550,7 +3464,6 @@
   "authors": [
    "Gianni Toniolo"
   ],
-  "original_title": "Oxford Handbook of the Italian Economy since Unification",
   "year": 2013,
   "pages": null,
   "cover": "https://www.ibs.it/images/9780199936694_0_0_536_0_75.jpg",
@@ -3572,7 +3485,6 @@
   "authors": [
    "James Binney"
   ],
-  "original_title": "The Physics of Quantum Mechanics",
   "year": 2010,
   "pages": 400,
   "cover": "https://covers.openlibrary.org/b/id/7320247-M.jpg",
@@ -3594,7 +3506,6 @@
   "authors": [
    "Oscar Wilde"
   ],
-  "original_title": "Picture of Dorian Grey",
   "pages": 186,
   "cover": "https://www.ibs.it/images/9780141439570_0_0_536_0_75.jpg",
   "rating": null,
@@ -3619,7 +3530,6 @@
   "authors": [
    "Plato"
   ],
-  "original_title": "πολιτεία",
   "year": 1554,
   "pages": 397,
   "cover": "https://covers.openlibrary.org/b/id/14410002-M.jpg",
@@ -3627,7 +3537,8 @@
   "overview": "The Republic is Plato's most famous work and one of the seminal texts of Western philosophy and politics. The characters in this Socratic dialogue - including Socrates himself - discuss whether the just or unjust man is happier. They are the philosopher-kings of imagined cities and they also discuss the nature of philosophy and the soul among other things.",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL51831W"
-  }
+  },
+  "original_title": "Πολιτεία"
  },
  {
   "id": "the-righteous-mind",
@@ -3643,7 +3554,6 @@
   "authors": [
    "Jonathan Haidt"
   ],
-  "original_title": "The Righteous Mind",
   "year": 2012,
   "pages": 493,
   "cover": "https://covers.openlibrary.org/b/id/7256782-M.jpg",
@@ -3665,7 +3575,6 @@
   "authors": [
    "Graeme Simsion"
   ],
-  "original_title": "The Rosie Project",
   "year": 2013,
   "pages": 326,
   "cover": "https://covers.openlibrary.org/b/id/10186221-M.jpg",
@@ -3691,7 +3600,6 @@
   "authors": [
    "Richard Dawkins"
   ],
-  "original_title": "The Selfish Gene",
   "pages": 352,
   "cover": "https://covers.openlibrary.org/b/id/8718355-M.jpg",
   "rating": 4.4,
@@ -3712,7 +3620,6 @@
   "authors": [
    "Arthur Conan Doyle"
   ],
-  "original_title": "The Sign of Four",
   "year": 1889,
   "pages": 156,
   "cover": "https://covers.openlibrary.org/b/id/9247987-M.jpg",
@@ -3734,7 +3641,6 @@
   "authors": [
    "Ernest Hemingway"
   ],
-  "original_title": "The Sun Also Rises",
   "year": 1926,
   "pages": 248,
   "cover": "https://covers.openlibrary.org/b/id/78741-M.jpg",
@@ -3756,7 +3662,6 @@
   "authors": [
    "Arthur Conan Doyle"
   ],
-  "original_title": "The Valley of Fear",
   "year": 1914,
   "pages": 206,
   "cover": "https://covers.openlibrary.org/b/id/8350377-M.jpg",
@@ -3783,7 +3688,6 @@
   "authors": [
    "Robert L. Heilbroner"
   ],
-  "original_title": "The worldly philosophers",
   "pages": 342,
   "cover": "https://covers.openlibrary.org/b/id/15106531-M.jpg",
   "rating": 4.5,
@@ -3804,14 +3708,14 @@
   "authors": [
    "Friedrich Nietzsche"
   ],
-  "original_title": "Thus Spoke Zarathustra",
   "pages": null,
   "cover": "https://www.ibs.it/images/9780140047486_0_0_536_0_75.jpg",
   "rating": null,
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL30880017W"
-  }
+  },
+  "original_title": "Also sprach Zarathustra"
  },
  {
   "id": "together",
@@ -3824,7 +3728,6 @@
   "authors": [
    "Vivek Murthy"
   ],
-  "original_title": "Together",
   "year": 2020,
   "pages": 352,
   "cover": "https://covers.openlibrary.org/b/id/14020867-M.jpg",
@@ -3847,7 +3750,6 @@
   "authors": [
    "Jean-Philippe Bouchaud"
   ],
-  "original_title": "Trades, Quotes and Prices",
   "year": 2018,
   "pages": 460,
   "cover": "https://www.ibs.it/images/9781107156050_0_0_536_0_75.jpg",
@@ -3871,7 +3773,6 @@
   "authors": [
    "Larry Harris"
   ],
-  "original_title": "Trading and Exchanges",
   "pages": 650,
   "cover": "https://covers.openlibrary.org/b/id/15164885-M.jpg",
   "rating": null,
@@ -3895,7 +3796,6 @@
   "authors": [
    "Noam Chomsky"
   ],
-  "original_title": "Understanding Power",
   "pages": 432,
   "cover": "https://covers.openlibrary.org/b/id/8551873-M.jpg",
   "rating": 4.1,
@@ -3913,6 +3813,7 @@
   "authors": [
    "Alexander Mitscherlich"
   ],
+  "original_title": "Auf dem Weg zur vaterlosen Gesellschaft",
   "cover": null
  },
  {
@@ -3928,7 +3829,6 @@
   "authors": [
    "Michael J. Sandel"
   ],
-  "original_title": "What Money Can't Buy",
   "year": 2011,
   "pages": 256,
   "cover": "https://covers.openlibrary.org/b/id/10202525-M.jpg",
@@ -3947,7 +3847,6 @@
   "authors": [
    "Fyodor Dostoevsky"
   ],
-  "original_title": "White Nights",
   "year": 2016,
   "pages": 112,
   "cover": "https://covers.openlibrary.org/b/id/14598226-M.jpg",
@@ -3955,7 +3854,8 @@
   "overview": "",
   "links": {
    "openlibrary": "https://openlibrary.org/works/OL36196411W"
-  }
+  },
+  "original_title": "Белые ночи"
  },
  {
   "id": "worlds-together-worlds-apart",
@@ -3969,7 +3869,6 @@
    "Robert Tignor",
    "Jeremy Adelman"
   ],
-  "original_title": "Worlds Together, Worlds Apart",
   "year": 2008,
   "pages": 592,
   "cover": "https://covers.openlibrary.org/b/id/10418107-M.jpg",
