@@ -84,7 +84,7 @@ def enrich(b, refresh):
     subjects = " | ".join(w.get("subject", [])).lower()
     out.update(
         authors=out["authors"] or list(dict.fromkeys(w.get("author_name", [])))[:3],
-        original_title=" ".join(w["title"].split()), year=b.get("year") or w.get("first_publish_year"),
+        year=b.get("year") or w.get("first_publish_year"),
         pages=w.get("number_of_pages_median"),
         cover=f"https://covers.openlibrary.org/b/id/{cover}-M.jpg" if cover and cover > 0 else None,
         genres=[g for g, rx in GENRES if re.search(rx, subjects)][:4],
@@ -100,9 +100,13 @@ def main():
     refresh = "--refresh" in sys.argv
     mine = json.load(open(os.path.join(ROOT, "data", "my-list.json"), encoding="utf-8"))
     covers = json.load(open(os.path.join(ROOT, "data", "covers.json"), encoding="utf-8"))  # {id: url}, chosen by hand
+    # {id: title}, only for translated books: the title Open Library gives is often that of another translation
+    originals = json.load(open(os.path.join(ROOT, "data", "original-titles.json"), encoding="utf-8"))
     lib, by_work, missing = [], {}, []
     for i, b in enumerate(mine, 1):
         book, key = enrich(b, refresh)
+        if b["id"] in originals:
+            book["original_title"] = originals[b["id"]]
         book["cover"] = covers.get(b["id"]) or book.get("cover")
         if i % 20 == 0:
             print(f"{i}/{len(mine)}", flush=True)
